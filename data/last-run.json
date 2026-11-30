@@ -1,8 +1,8 @@
 {
- "at": "2026-11-29T19:31:03.693Z",
- "added": 352,
- "merged": 5,
- "excluded": 15,
+ "at": "2026-11-30T01:48:14.133Z",
+ "added": 223,
+ "merged": 8,
+ "excluded": 18,
  "total": 6000,
  "failed": 3,
  "feeds": [
@@ -12,9 +12,9 @@
    "url": "https://www.teraz.sk/rss/ekonomika.rss",
    "ok": true,
    "items": 15,
-   "fresh": 8,
+   "fresh": 1,
    "skipped": 0,
-   "ms": 168
+   "ms": 181
   },
   {
    "category": "ekonomika",
@@ -22,9 +22,9 @@
    "url": "https://ekonomika.sme.sk/rss",
    "ok": true,
    "items": 20,
-   "fresh": 4,
+   "fresh": 0,
    "skipped": 0,
-   "ms": 679
+   "ms": 731
   },
   {
    "category": "ekonomika",
@@ -32,9 +32,19 @@
    "url": "https://spravy.pravda.sk/rss/xml/",
    "ok": true,
    "items": 20,
-   "fresh": 0,
-   "skipped": 20,
-   "ms": 943
+   "fresh": 2,
+   "skipped": 18,
+   "ms": 1054
+  },
+  {
+   "category": "ekonomika",
+   "feed": "Google News · téma BUSINESS",
+   "url": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=sk&gl=SK&ceid=SK%3Ask",
+   "ok": true,
+   "items": 24,
+   "fresh": 4,
+   "skipped": 0,
+   "ms": 262
   },
   {
    "category": "ekonomika",
@@ -44,47 +54,37 @@
    "items": 10,
    "fresh": 0,
    "skipped": 10,
-   "ms": 260
-  },
-  {
-   "category": "ekonomika",
-   "feed": "Google News · téma BUSINESS",
-   "url": "https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=sk&gl=SK&ceid=SK%3Ask",
-   "ok": true,
-   "items": 24,
-   "fresh": 5,
-   "skipped": 0,
-   "ms": 243
+   "ms": 575
   },
   {
    "category": "ekonomika",
    "feed": "Google News · „ekonomika Slovensko“",
    "url": "https://news.google.com/rss/search?q=ekonomika%20Slovensko%20when%3A2d&hl=sk&gl=SK&ceid=SK%3Ask",
    "ok": true,
-   "items": 29,
-   "fresh": 12,
+   "items": 56,
+   "fresh": 11,
    "skipped": 0,
-   "ms": 306
+   "ms": 328
   },
   {
    "category": "ekonomika",
    "feed": "Google News · „inflácia OR HDP OR NBS OR ECB OR \"štátny rozpočet\"“",
    "url": "https://news.google.com/rss/search?q=infl%C3%A1cia%20OR%20HDP%20OR%20NBS%20OR%20ECB%20OR%20%22%C5%A1t%C3%A1tny%20rozpo%C4%8Det%22%20when%3A3d&hl=sk&gl=SK&ceid=SK%3Ask",
    "ok": true,
-   "items": 25,
-   "fresh": 3,
+   "items": 35,
+   "fresh": 6,
    "skipped": 0,
-   "ms": 338
+   "ms": 341
   },
   {
    "category": "ekonomika",
    "feed": "Google News · „firmy OR investícia OR prepúšťanie OR mzdy“",
    "url": "https://news.google.com/rss/search?q=firmy%20OR%20invest%C3%ADcia%20OR%20prep%C3%BA%C5%A1%C5%A5anie%20OR%20mzdy%20when%3A2d&hl=sk&gl=SK&ceid=SK%3Ask",
    "ok": true,
-   "items": 42,
-   "fresh": 17,
+   "items": 25,
+   "fresh": 5,
    "skipped": 0,
-   "ms": 360
+   "ms": 243
   },
   {
    "category": "ekonomika",
@@ -92,67 +92,67 @@
    "url": "https://hnonline.sk/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 6118
+   "ms": 6147
   },
   {
    "category": "marketing",
    "feed": "Google News · „site:strategie.hnonline.sk“",
    "url": "https://news.google.com/rss/search?q=site%3Astrategie.hnonline.sk%20when%3A7d&hl=sk&gl=SK&ceid=SK%3Ask",
    "ok": true,
-   "items": 23,
-   "fresh": 2,
+   "items": 21,
+   "fresh": 0,
    "skipped": 0,
-   "ms": 270
+   "ms": 251
   },
   {
    "category": "marketing",
    "feed": "Google News · „site:medialne.trend.sk“",
    "url": "https://news.google.com/rss/search?q=site%3Amedialne.trend.sk%20when%3A14d&hl=sk&gl=SK&ceid=SK%3Ask",
    "ok": true,
-   "items": 85,
-   "fresh": 36,
+   "items": 92,
+   "fresh": 28,
    "skipped": 0,
-   "ms": 323
+   "ms": 332
   },
   {
    "category": "marketing",
    "feed": "Google News · „marketing“",
    "url": "https://news.google.com/rss/search?q=marketing%20when%3A3d&hl=sk&gl=SK&ceid=SK%3Ask",
    "ok": true,
-   "items": 20,
-   "fresh": 3,
+   "items": 19,
+   "fresh": 2,
    "skipped": 0,
-   "ms": 272
+   "ms": 247
   },
   {
    "category": "marketing",
    "feed": "Google News · „reklama OR \"reklamná kampaň\" OR reklamná agentúra“",
    "url": "https://news.google.com/rss/search?q=reklama%20OR%20%22reklamn%C3%A1%20kampa%C5%88%22%20OR%20reklamn%C3%A1%20agent%C3%BAra%20when%3A3d&hl=sk&gl=SK&ceid=SK%3Ask",
    "ok": true,
-   "items": 8,
+   "items": 9,
    "fresh": 0,
    "skipped": 0,
-   "ms": 272
+   "ms": 300
   },
   {
    "category": "marketing",
    "feed": "Google News · „branding OR značka OR \"influencer marketing\"“",
    "url": "https://news.google.com/rss/search?q=branding%20OR%20zna%C4%8Dka%20OR%20%22influencer%20marketing%22%20when%3A5d&hl=sk&gl=SK&ceid=SK%3Ask",
    "ok": true,
-   "items": 19,
+   "items": 27,
    "fresh": 1,
    "skipped": 0,
-   "ms": 338
+   "ms": 303
   },
   {
    "category": "marketing",
    "feed": "Google News · „\"sociálne siete\" OR \"digitálny marketing\" OR \"online marketing\"“",
    "url": "https://news.google.com/rss/search?q=%22soci%C3%A1lne%20siete%22%20OR%20%22digit%C3%A1lny%20marketing%22%20OR%20%22online%20marketing%22%20when%3A5d&hl=sk&gl=SK&ceid=SK%3Ask",
    "ok": true,
-   "items": 27,
-   "fresh": 4,
+   "items": 20,
+   "fresh": 0,
    "skipped": 0,
-   "ms": 275
+   "ms": 264
   },
   {
    "category": "marketing",
@@ -162,7 +162,7 @@
    "items": 0,
    "fresh": 0,
    "skipped": 0,
-   "ms": 165
+   "ms": 186
   },
   {
    "category": "politika",
@@ -171,7 +171,7 @@
    "ok": true,
    "items": 20,
    "fresh": 2,
-   "skipped": 16,
+   "skipped": 15,
    "ms": 2
   },
   {
@@ -180,9 +180,9 @@
    "url": "https://www.teraz.sk/rss/slovensko.rss",
    "ok": true,
    "items": 15,
-   "fresh": 7,
+   "fresh": 1,
    "skipped": 0,
-   "ms": 126
+   "ms": 127
   },
   {
    "category": "politika",
@@ -190,7 +190,7 @@
    "url": "https://dennikn.sk/feed/",
    "ok": true,
    "items": 10,
-   "fresh": 3,
+   "fresh": 0,
    "skipped": 7,
    "ms": 1
   },
@@ -200,9 +200,9 @@
    "url": "https://domov.sme.sk/rss",
    "ok": true,
    "items": 20,
-   "fresh": 8,
+   "fresh": 1,
    "skipped": 0,
-   "ms": 625
+   "ms": 490
   },
   {
    "category": "politika",
@@ -210,39 +210,39 @@
    "url": "https://news.google.com/rss/headlines/section/topic/NATION?hl=sk&gl=SK&ceid=SK%3Ask",
    "ok": true,
    "items": 70,
-   "fresh": 25,
+   "fresh": 10,
    "skipped": 0,
-   "ms": 591
+   "ms": 438
   },
   {
    "category": "politika",
    "feed": "Google News · „politika“",
    "url": "https://news.google.com/rss/search?q=politika%20when%3A2d&hl=sk&gl=SK&ceid=SK%3Ask",
    "ok": true,
-   "items": 83,
-   "fresh": 30,
+   "items": 100,
+   "fresh": 9,
    "skipped": 0,
-   "ms": 293
+   "ms": 383
   },
   {
    "category": "politika",
    "feed": "Google News · „vláda OR parlament OR koalícia OR opozícia“",
    "url": "https://news.google.com/rss/search?q=vl%C3%A1da%20OR%20parlament%20OR%20koal%C3%ADcia%20OR%20opoz%C3%ADcia%20when%3A2d&hl=sk&gl=SK&ceid=SK%3Ask",
    "ok": true,
-   "items": 55,
-   "fresh": 14,
+   "items": 54,
+   "fresh": 3,
    "skipped": 0,
-   "ms": 346
+   "ms": 313
   },
   {
    "category": "politika",
    "feed": "Google News · „premiér OR prezident OR minister Slovensko“",
    "url": "https://news.google.com/rss/search?q=premi%C3%A9r%20OR%20prezident%20OR%20minister%20Slovensko%20when%3A2d&hl=sk&gl=SK&ceid=SK%3Ask",
    "ok": true,
-   "items": 43,
-   "fresh": 14,
+   "items": 42,
+   "fresh": 5,
    "skipped": 0,
-   "ms": 412
+   "ms": 323
   },
   {
    "category": "politika",
@@ -250,37 +250,37 @@
    "url": "https://hnonline.sk/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 6062
+   "ms": 6095
   },
   {
    "category": "ryba",
    "feed": "Google News · „rybári OR rybolov OR rybárstvo“",
    "url": "https://news.google.com/rss/search?q=ryb%C3%A1ri%20OR%20rybolov%20OR%20ryb%C3%A1rstvo%20when%3A14d&hl=sk&gl=SK&ceid=SK%3Ask",
    "ok": true,
-   "items": 10,
-   "fresh": 5,
+   "items": 17,
+   "fresh": 8,
    "skipped": 0,
-   "ms": 199
+   "ms": 267
   },
   {
    "category": "ryba",
    "feed": "Google News · „ryby OR rybník OR \"Slovenský rybársky zväz\"“",
    "url": "https://news.google.com/rss/search?q=ryby%20OR%20rybn%C3%ADk%20OR%20%22Slovensk%C3%BD%20ryb%C3%A1rsky%20zv%C3%A4z%22%20when%3A14d&hl=sk&gl=SK&ceid=SK%3Ask",
    "ok": true,
-   "items": 29,
-   "fresh": 8,
-   "skipped": 15,
-   "ms": 278
+   "items": 28,
+   "fresh": 3,
+   "skipped": 18,
+   "ms": 260
   },
   {
    "category": "ryba",
    "feed": "Google News · „kapor OR pstruh OR sumec OR šťuka OR zubáč“",
    "url": "https://news.google.com/rss/search?q=kapor%20OR%20pstruh%20OR%20sumec%20OR%20%C5%A1%C5%A5uka%20OR%20zub%C3%A1%C4%8D%20when%3A14d&hl=sk&gl=SK&ceid=SK%3Ask",
    "ok": true,
-   "items": 8,
-   "fresh": 2,
+   "items": 11,
+   "fresh": 4,
    "skipped": 0,
-   "ms": 212
+   "ms": 241
   },
   {
    "category": "ryba",
@@ -290,17 +290,17 @@
    "items": 1,
    "fresh": 1,
    "skipped": 0,
-   "ms": 247
+   "ms": 206
   },
   {
    "category": "ryba",
    "feed": "Google News · „site:srzrada.sk“",
    "url": "https://news.google.com/rss/search?q=site%3Asrzrada.sk%20when%3A30d&hl=sk&gl=SK&ceid=SK%3Ask",
    "ok": true,
-   "items": 28,
-   "fresh": 25,
+   "items": 70,
+   "fresh": 61,
    "skipped": 0,
-   "ms": 314
+   "ms": 341
   },
   {
    "category": "sport",
@@ -308,9 +308,9 @@
    "url": "https://www.teraz.sk/rss/sport.rss",
    "ok": true,
    "items": 15,
-   "fresh": 15,
+   "fresh": 11,
    "skipped": 0,
-   "ms": 127
+   "ms": 131
   },
   {
    "category": "sport",
@@ -318,9 +318,9 @@
    "url": "https://sport.sme.sk/rss",
    "ok": true,
    "items": 200,
-   "fresh": 39,
+   "fresh": 10,
    "skipped": 0,
-   "ms": 948
+   "ms": 1366
   },
   {
    "category": "sport",
@@ -328,29 +328,29 @@
    "url": "https://news.google.com/rss/headlines/section/topic/SPORTS?hl=sk&gl=SK&ceid=SK%3Ask",
    "ok": true,
    "items": 70,
-   "fresh": 22,
+   "fresh": 21,
    "skipped": 0,
-   "ms": 566
+   "ms": 436
   },
   {
    "category": "sport",
    "feed": "Google News · „šport Slovensko“",
    "url": "https://news.google.com/rss/search?q=%C5%A1port%20Slovensko%20when%3A2d&hl=sk&gl=SK&ceid=SK%3Ask",
    "ok": true,
-   "items": 77,
-   "fresh": 31,
+   "items": 48,
+   "fresh": 7,
    "skipped": 0,
-   "ms": 376
+   "ms": 301
   },
   {
    "category": "sport",
    "feed": "Google News · „hokej OR futbal OR tenis Slovensko“",
    "url": "https://news.google.com/rss/search?q=hokej%20OR%20futbal%20OR%20tenis%20Slovensko%20when%3A2d&hl=sk&gl=SK&ceid=SK%3Ask",
    "ok": true,
-   "items": 28,
+   "items": 53,
    "fresh": 6,
    "skipped": 0,
-   "ms": 322
+   "ms": 327
   },
   {
    "category": "sport",
@@ -358,7 +358,7 @@
    "url": "https://hnonline.sk/rss",
    "ok": false,
    "error": "HTTP 403",
-   "ms": 6061
+   "ms": 6073
   }
  ]
 }
