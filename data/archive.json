@@ -1,6 +1,292 @@
 {
- "updatedAt": "2026-12-19T21:53:42.289Z",
+ "updatedAt": "2026-12-20T00:28:04.570Z",
  "items": [
+  {
+   "id": "9b5d3fa5f94edfc6",
+   "title": "Fanúšikovia detektívok spozornejú. Netflix pripravuje seriál podľa úspešnej severskej knižnej série",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQWVRQV1VhMmRESXRMQ0RuU3RFVE9VUkRRSkhqMTFaSkJWek5NNjZhWEdKWml3c0NRYkRuSEJReHNTSGw2emZCWE5zZklpYWJZWS1rRWxzbXNlTTR5WjU5QmdTaVd4REYxREFIODh0TnFxTk9TblRWbC02UU9uOFNZTVBNYm95alN5SndLcllRMW9jOHpQSEVyUWFicHk3VkluMXUtWnFyeDFHaTZpZmpXaEJRSHhoSEFtVXZPRkE5SFY1ZF9nQzlZUzlGZFoxY00?oc=5",
+   "isGoogleLink": true,
+   "source": {
+    "name": "Mediálne",
+    "domain": "medialne.trend.sk",
+    "url": "https://medialne.trend.sk"
+   },
+   "publishedAt": "2026-12-19T23:59:00.000Z",
+   "firstSeenAt": "2026-12-20T00:27:42.092Z",
+   "categories": [
+    "marketing"
+   ],
+   "image": "",
+   "summary": "",
+   "via": "googlenews"
+  },
+  {
+   "id": "fc2182e2e103c387",
+   "title": "Racing Vallbona-2: výsledky, program, tabuľka a štatistiky | footboom1.com",
+   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OeUd0aDdzdlFBS2lZT2xBY0NJOVlEdHF6ZDMwQ252M2tZS25uM0RKdy00N0FBRmdwSmp5MktIUlBaRUJzbDRoVm1KUkdnWWhpb0hycUFtZDFWY0REZWhTWHoyYjAyaVdOQUVXMQ?oc=5",
+   "isGoogleLink": true,
+   "source": {
+    "name": "Footboom",
+    "domain": "footboom1.com",
+    "url": "https://www.footboom1.com"
+   },
+   "publishedAt": "2026-12-19T23:43:41.000Z",
+   "firstSeenAt": "2026-12-20T00:27:48.805Z",
+   "categories": [
+    "sport"
+   ],
+   "image": "",
+   "summary": "",
+   "via": "googlenews"
+  },
+  {
+   "id": "154f5977dcb5a6ad",
+   "title": "Kapor vo vani, darčeky z Tuzexu a boj so svetielkami. Takto vyzerali Vianoce za socializmu",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQVJUX3hPSmZ1el95MGw1TFdnS01XLUZ6aERQaGx6ZFNZcG9ENGtJV0wyWC01YUZ0U2w2VURxUkZZcVZ6VVV5b0tPVTFIZUF2U3ROd2Rfb3RFRXU5R2xXVkQ5eXNvUnYycmtfX1gwQ1VXYW52X0JfbVdqcmk3MjgtcTZoMjV0R0otalFWckNwalktMVRrMkFYQ2VMOEEwTVRTajI0bi1ONENPSXVOWTJqWHc4TDVkV0Q4NWt0RmVfZUdNQUVnLVFMTXFZWHZYNzd0LV9vRQ?oc=5",
+   "isGoogleLink": true,
+   "source": {
+    "name": "Mediaklik",
+    "domain": "mediaklik.sk",
+    "url": "https://www.mediaklik.sk"
+   },
+   "publishedAt": "2026-12-19T23:02:54.000Z",
+   "firstSeenAt": "2026-12-20T00:27:53.146Z",
+   "categories": [
+    "ryba"
+   ],
+   "image": "",
+   "summary": "",
+   "via": "googlenews"
+  },
+  {
+   "id": "6e42d1c448a54e24",
+   "title": "Slovenské rodiny dramaticky chudobnejú. Z desiatok miliárd na účtoch nám ukrajuje vláda aj inflácia",
+   "url": "https://www.pravda.sk/spravy/ekonomika/clanok/2100999-slovenske-rodiny-dramaticky-chudobneju-z-desiatok-miliard-na-uctoch-nam-ukrajuje-vlada-aj-inflacia",
+   "isGoogleLink": false,
+   "source": {
+    "name": "Pravda",
+    "domain": "pravda.sk",
+    "url": "https://pravda.sk"
+   },
+   "publishedAt": "2026-12-19T23:00:33.000Z",
+   "firstSeenAt": "2026-12-20T00:27:43.244Z",
+   "categories": [
+    "ekonomika",
+    "politika"
+   ],
+   "image": "https://prvd.sk/cdn/2025/04/04/4x3-medium/senior-peniaze-financie-dochodok.jpg?v=jfc",
+   "summary": "Slováci držia na bankových účtoch stále desiatky miliárd eur. Za veľkými číslami sa však skrýva nepríjemná realita. Rast úspor sa takmer zastavil a prieskumy hovoria o tom, že veľká časť z ľudí nemá odložené vôbec nič.…",
+   "via": "rss"
+  },
+  {
+   "id": "ec1facdd4f35aa06",
+   "title": "Obľúbený seriál s Jennifer Aniston sa definitívne končí",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPT0FOeUhRbHRoeEd6RHE1ank3YzJEN0hNTl9LWGJKcnhvRnFJTnRCWWZfUElHZWtSZEtnSnBCYmJVUHhkcGN3blRvYWxjaEZpT1REMVhqeklFT1dydmZyWTlFMWV6ZzJqTTVMdW0yVnhjZmc5eV81RUZONFNPWEctX0xXOG5hWVFVTDRsZXVtTkZfY1hUM2tsYkV0ZktGU3lxYmZpd1ptdlNYUDI4MWtGT3ZSbDBEYmVaZ0xUQQ?oc=5",
+   "isGoogleLink": true,
+   "source": {
+    "name": "Mediálne",
+    "domain": "medialne.trend.sk",
+    "url": "https://medialne.trend.sk"
+   },
+   "publishedAt": "2026-12-19T23:00:00.000Z",
+   "firstSeenAt": "2026-12-20T00:27:42.092Z",
+   "categories": [
+    "marketing"
+   ],
+   "image": "",
+   "summary": "",
+   "via": "googlenews"
+  },
+  {
+   "id": "a8d6bf91ec3a1bbe",
+   "title": "Pamätáte si socialistické králikárne? Kedysi bytový experiment režimu dnes zachraňuje mladých",
+   "url": "https://www.pravda.sk/spravy/domace/clanok/2101109-pamatate-si-socialisticke-kralikarne-kedysi-bytovy-experiment-rezimu-dnes-zachranuje-mladych",
+   "isGoogleLink": false,
+   "source": {
+    "name": "Pravda",
+    "domain": "pravda.sk",
+    "url": "https://pravda.sk"
+   },
+   "publishedAt": "2026-12-19T23:00:00.000Z",
+   "firstSeenAt": "2026-12-20T00:27:45.746Z",
+   "categories": [
+    "politika"
+   ],
+   "image": "https://prvd.sk/cdn/2026/12/18/2578931/4x3-medium/kolaz-byt-pri-strkovci.jpg?v=T/w",
+   "summary": "V časoch drahého bývania je množstvo Slovákov nútených bývať v malom. Stále viac sa však ukazuje, že cestou k väčšiemu pohodliu v byte nemusí byť iba kúpa trojizbáku. Niekedy stačí lepšie využiť metre, ktoré už človek…",
+   "via": "rss"
+  },
+  {
+   "id": "9650bbf079c8374a",
+   "title": "Vlhová v obrovskom slalome a Tipsport liga. Športový program na dnes (20. december)",
+   "url": "https://sportnet.sme.sk/spravy/sportovy-program-na-dnes-nedela-20-december-2026/",
+   "isGoogleLink": false,
+   "source": {
+    "name": "SME Šport",
+    "domain": "sportnet.sme.sk",
+    "url": "https://sportnet.sme.sk"
+   },
+   "publishedAt": "2026-12-19T23:00:00.000Z",
+   "firstSeenAt": "2026-12-20T00:27:46.425Z",
+   "categories": [
+    "sport"
+   ],
+   "image": "https://mediamanager.ws/images/1000x0/pages/s/sportnet.sme.sk/2026/11/2026-11-14t000000z-450910661-mt1sipa000yc9onw-rtrmadp-3-sipa-usa.JPG",
+   "summary": "Pozrite si prehľad športových udalostí v nedeľu 20. decembra. Aký je program dňa?",
+   "via": "rss"
+  },
+  {
+   "id": "5319d1310c979cdd",
+   "title": "Je zavedenie 4-dňového pracovného týždňa reálne? Nie všetky firmy si ho môžu dovoliť",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOd0dMT183SktiSGdpY3FZcmNoWDFnRHRNZmlUVVFjWE0wZTRBSnJLVGhBSnA5MzJnd3pwRnNGVkEydjFFLUhZWnVWUllqYVZBWE5IdUZacWhoUG1WX0ZMMm56TGk4T0dTTTZNT2Qxd0tyWEw0S3d4VFF4VHRrSzNTUm9KcWUyamREVkpOajlnUDQ0U3ctYlBLMS1ad2JJX3FmaEtxaEU2MzRmTWpicFBvdFR3?oc=5",
+   "isGoogleLink": true,
+   "source": {
+    "name": "Dnes24.sk",
+    "domain": "dnes24.sk",
+    "url": "https://www.dnes24.sk"
+   },
+   "publishedAt": "2026-12-19T23:00:00.000Z",
+   "firstSeenAt": "2026-12-20T00:27:46.842Z",
+   "categories": [
+    "ekonomika"
+   ],
+   "image": "",
+   "summary": "",
+   "via": "googlenews"
+  },
+  {
+   "id": "6fc8498ac633fa96",
+   "title": "Od veslovania k dátovej vede. Talentovaná Slovenka Viktória sa presadila za oceánom",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYk1CeFFnWkljcW9ncVJoRUZFS1ViaFB3dFREdy1vVTN0LTFmQ0lsZ2ZYUTlFdmNrQ21STEVpSUZubUtOWXN4MTZWcm12NTdXTWVuRjkyRi05R1dCRUQ2Y2ZrTVozNE1uZXpnSXFNTFpoT2lNXzNqY091cmptMFdpQTVyRXdpbU9WdXdXZ3FtU2ZHYXdBTzlQcmlmQVBRZmkwTllLVDZvVzB2d0ZhMWxVSFc2TkVNeGdsU1hrRC1KSQ?oc=5",
+   "isGoogleLink": true,
+   "source": {
+    "name": "tnlive.sk",
+    "domain": "tnlive.sk",
+    "url": "https://tnlive.sk"
+   },
+   "publishedAt": "2026-12-19T23:00:00.000Z",
+   "firstSeenAt": "2026-12-20T00:27:50.197Z",
+   "categories": [
+    "politika"
+   ],
+   "image": "",
+   "summary": "",
+   "via": "googlenews"
+  },
+  {
+   "id": "7b8d7a6a32095085",
+   "title": "Viete, čo symbolizuje štvrtá adventná sviečka?",
+   "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE92YTVkQVFpRERCY2luLTdiYmV0Z2Q0Z2VWMW5WMGFrQzVnM0I3ZldWZERXRnVZSUNFbXFLQmk2d2kyVHI3TzZrTURtbk10WVNuc1lEaEgtYmZyRVZ1YkFOalRFeURnU3pvaExGbUpIV1B0NldoZElr?oc=5",
+   "isGoogleLink": true,
+   "source": {
+    "name": "novohradske.sk",
+    "domain": "novohradske.sk",
+    "url": "https://novohradske.sk"
+   },
+   "publishedAt": "2026-12-19T22:36:33.000Z",
+   "firstSeenAt": "2026-12-20T00:27:42.621Z",
+   "categories": [
+    "marketing"
+   ],
+   "image": "",
+   "summary": "",
+   "via": "googlenews"
+  },
+  {
+   "id": "d90102c2f76ee92a",
+   "title": "Zlaté obdobie Barcelony neutícha. Dvanástou výhrou v rade vytvorila rekord",
+   "url": "https://sportnet.sme.sk/spravy/futbal-vysledky-dnes-sobota-19-december-17-kolo-la-liga-2026-2027/",
+   "isGoogleLink": false,
+   "source": {
+    "name": "SME Šport",
+    "domain": "sportnet.sme.sk",
+    "url": "https://sportnet.sme.sk"
+   },
+   "publishedAt": "2026-12-19T22:17:24.000Z",
+   "firstSeenAt": "2026-12-20T00:27:46.425Z",
+   "categories": [
+    "sport"
+   ],
+   "image": "https://mediamanager.ws/images/1000x0/pages/s/sportnet.sme.sk/2026/12/spain-la-liga-soccer933612.jpg",
+   "summary": "Domácich nasmeroval za víťazstvo Raphinha, ktorý skóroval v úvodných piatich minútach dvakrát.",
+   "via": "rss"
+  },
+  {
+   "id": "08d101f08b1bf0e3",
+   "title": "Dve zlatá z Milána aj svetový rekord. Mladý rýchlokorčuliar sa stal najlepším českým športovcom",
+   "url": "https://sportnet.sme.sk/spravy/sport-metodej-jilek-sportovec-roka-cesko-2026/",
+   "isGoogleLink": false,
+   "source": {
+    "name": "SME Šport",
+    "domain": "sportnet.sme.sk",
+    "url": "https://sportnet.sme.sk"
+   },
+   "publishedAt": "2026-12-19T22:11:46.000Z",
+   "firstSeenAt": "2026-12-20T00:27:46.425Z",
+   "categories": [
+    "sport"
+   ],
+   "image": "https://mediamanager.ws/images/1000x0/pages/s/sportnet.sme.sk/2026/02/milan-cortina-olympics-speedskating077649.jpg",
+   "summary": "Medzi kolektívmi triumfovali po siedmy raz v histórii českej tenistky, ktoré ovládli Pohár Billie Jean Kingovej.",
+   "via": "rss"
+  },
+  {
+   "id": "7aac8b638837deb6",
+   "title": "VIDEO: Šok pre slovenské MMA. Naša jednotka ťažkej váhy inkasovala tvrdé KO",
+   "url": "https://sportnet.sme.sk/spravy/mma-stefan-vojcak-vs-artur-szpilka-ko-video-ksw-124-gliwice-2026/",
+   "isGoogleLink": false,
+   "source": {
+    "name": "SME Šport",
+    "domain": "sportnet.sme.sk",
+    "url": "https://sportnet.sme.sk"
+   },
+   "publishedAt": "2026-12-19T22:02:07.000Z",
+   "firstSeenAt": "2026-12-20T00:27:46.425Z",
+   "categories": [
+    "sport"
+   ],
+   "image": "https://mediamanager.ws/images/1000x0/pages/s/sportnet.sme.sk/2026/12/vojcak-szpilka.png",
+   "summary": "Titulový zápas priniesol jeden z najrýchlejších koncov večera.",
+   "via": "rss"
+  },
+  {
+   "id": "d5bfb4f53f34abbc",
+   "title": "ONLINE Minnesota Wild - Montreal Canadiens (Juraj Slafkovský) / NHL",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNMVNCMGk4N0MxQ1F4dXhFa3diQWUweGotcHJuLUcydGZvSW5hS2h6bHZNQ3ZEMkRheVBXdlpWUWV2WXFLdFJYVmZiOFM4Nzhlek1kRUtNNnlFS3ppd3V2UkhTaDVzMHlOYmJVLVNkd3NkRzNydmN1anc0dkc5Y2JDRkJfOUhhSkFWckl1MWVWVUFYdnV3b1ZqcWh0cTVkOFZuazcwQmNRVWtnZWZ1c2plQw?oc=5",
+   "isGoogleLink": true,
+   "source": {
+    "name": "Šport.sk",
+    "domain": "sport.aktuality.sk",
+    "url": "https://sport.aktuality.sk"
+   },
+   "publishedAt": "2026-12-19T22:01:30.000Z",
+   "firstSeenAt": "2026-12-20T00:27:47.661Z",
+   "categories": [
+    "sport"
+   ],
+   "image": "",
+   "summary": "",
+   "via": "googlenews"
+  },
+  {
+   "id": "cdcebfe1824e5233",
+   "title": "VIDEO: Vypäté derby v Budapešti. Borbélyho Ferencváros padol po góle brankára",
+   "url": "https://sportnet.sme.sk/spravy/futbal-ujpest-ferencvaros-vysledok-gol-brankar-madarska-liga-2026-2027/",
+   "isGoogleLink": false,
+   "source": {
+    "name": "SME Šport",
+    "domain": "sportnet.sme.sk",
+    "url": "https://sportnet.sme.sk"
+   },
+   "publishedAt": "2026-12-19T21:59:24.000Z",
+   "firstSeenAt": "2026-12-20T00:27:46.425Z",
+   "categories": [
+    "sport"
+   ],
+   "image": "https://mediamanager.ws/images/1000x0/pages/s/sportnet.sme.sk/2026/12/pe-ter-szappanos.jpeg",
+   "summary": "Vysoký gólman pribehol v poslednej akcii zápasu do šestnástky súpera, kde jeho tím zahrával rohový kop.",
+   "via": "rss"
+  },
   {
    "id": "d88e2770748c345c",
    "title": "Orlen sprevádzkoval samoobslužné čerpacie stanice, zvyšné sú stále zatvorené",
@@ -19,6 +305,25 @@
    "image": "https://image.smedata.sk/image/w660-h440/01a28423-617b-7cce-840d-7377a73ae255.jpg",
    "summary": "Možnosť platby prostredníctvom palivových kariet fleetových zákazníkov je naďalej obmedzená.",
    "via": "rss"
+  },
+  {
+   "id": "dbfd4218d2a036d2",
+   "title": "Skontroluj si, či sa ti vo vreckách náhodou nepovaľuje poklad. Tieto dvojeurovky majú hodnotu skoro 5-tisíc eur",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQaWFpV29FWXVFZGlpUnpONUoyRzdKR1VNWTNKdm1EaFcyd0NycElSSmlhRU5yYzJNeFJsVmkzX2huVXEtX0ZhMjJqTXNaWFFUeXhReVdTTU83S1RPWl91X1FDZHBFTmtMVExXUEIzVXROelduVnVBb0d1NUpGcXhVM3pUbTI5dWpXV1BYZXFWYUxxNnpmSFpqdTVNMUM4QU9vVW5rMjY3Q2lqNHFONldFbXh4WExqWV9lSFM4RmxnNVVuZVluLUptd0szVFlrcE01ZWx3b184TnRuanNlX0o1aUZWUDJxYzA1WU53aUNKRHlFRWs2cjh2WU80c1d1QQ?oc=5",
+   "isGoogleLink": true,
+   "source": {
+    "name": "Refresher News",
+    "domain": "news.refresher.sk",
+    "url": "https://news.refresher.sk"
+   },
+   "publishedAt": "2026-12-19T21:41:51.000Z",
+   "firstSeenAt": "2026-12-20T00:27:46.308Z",
+   "categories": [
+    "ekonomika"
+   ],
+   "image": "",
+   "summary": "",
+   "via": "googlenews"
   },
   {
    "id": "30c9daa82b46907a",
@@ -477,6 +782,25 @@
    "via": "googlenews"
   },
   {
+   "id": "eb19403be87efa6f",
+   "title": "Reval od bolesti a ihrisko opustil na nosidlách: AC Miláno v šlágri prišlo o body aj oporu obrany",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOZWVjdkREZWswOUsxX3dZQTNTTWY0MmEwM25FaWE0S25qREkxT1I5b29kQ1cxcm00RnRPdEZieWFLbjBrVDExM2Zja3FiYUNaUXpkZUVQMkp4TTRuTlY5Skk2V2JRT29VT0x3aDdPZ3BscU1nNlAzX2dZcUtLYjFhYjkzd3NJeWZ3cGRKVjJoakJxQjd1cTIyc3p2YWZEV2QwY2ZRNW5NUTJlbmNMc2FTVFhrb0IyUFU0VWxVS3J2NmdhT3lzYmpBMUkyOA?oc=5",
+   "isGoogleLink": true,
+   "source": {
+    "name": "Športky.sk",
+    "domain": "sportky.zoznam.sk",
+    "url": "https://sportky.zoznam.sk"
+   },
+   "publishedAt": "2026-12-19T21:26:15.000Z",
+   "firstSeenAt": "2026-12-20T00:27:47.661Z",
+   "categories": [
+    "sport"
+   ],
+   "image": "",
+   "summary": "",
+   "via": "googlenews"
+  },
+  {
    "id": "c2998c45d9c56c37",
    "title": "Kapustíková s fantastickým výkonom. V Engelbergu vytvorila nový slovenský rekord",
    "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNcURfNDNya09GclZRNmN1eGF5YzVrRmNWZGpMLWZXbUhwQWUxOEJYakFBb2NVbDBDa3pDUy1kNm1BT1lOY0dHS3ZHY01EdlFGT1FxUnlQLWM3VEhPTzBFcUhqMm5hc0FreDJjZ21ZNk9mWkFvNkRhOThlRmFaY0VVVFBJXzdpNTVpX05fWG10OU5ZQTZXdmFFZVBzQ2M3cjg4aUgzMUk0eHQ0d0NXMkR1QU5QaG9jZw?oc=5",
@@ -570,6 +894,25 @@
    "image": "https://mediamanager.ws/images/1000x0/pages/s/sportnet.sme.sk/2026/12/flames-panthers-hockey933535.jpg",
    "summary": "Panthers položili základ triumfu v prvej dvadsaťmimútovke, ktorú ovládli 3:0.",
    "via": "rss"
+  },
+  {
+   "id": "e7e2ef0a5f4473b6",
+   "title": "Centrum Trnavy zostalo bez elektriny, vianočné trhy zahalila tma. Ľudia uviazli na vyhliadkovom kolese",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNdlVWVUZhb012NXNKSE8zeW5DWjJ4ek55c3Q0RzJfR3hDRXAxZWZ5cDhsMlJwWV91RVUtOFcteEdIWUZEbXlpUU9LbjFaTGdHUm4wek9leWJCbTJud3ZFX0hhMlAwVWY5U2JvZ2V4ZjBBVEp3N293SUIxd3J5dTlQaXBZN3RYTlQ5UkFCOGRjb3pyQ2JPUVZIakRMem53dGZ2Y0xrMEtTUS14OFZtekZGQmtRUTV5OUI4RnhZLWNqQVZKRHRvWkRWem5FRzFYN0Q4RzFfb254MkN1SFp4d1lwOFFSTU90SVpwTVVscXdyNGUzT3pVTXI5OTA0ekhhLTlD?oc=5",
+   "isGoogleLink": true,
+   "source": {
+    "name": "Pravda",
+    "domain": "pravda.sk",
+    "url": "https://www.pravda.sk"
+   },
+   "publishedAt": "2026-12-19T20:55:09.000Z",
+   "firstSeenAt": "2026-12-20T00:27:49.546Z",
+   "categories": [
+    "politika"
+   ],
+   "image": "",
+   "summary": "",
+   "via": "googlenews"
   },
   {
    "id": "0d2f3d675b57aed2",
@@ -819,6 +1162,25 @@
    "via": "googlenews"
   },
   {
+   "id": "9f5dba1242b00494",
+   "title": "Fico kritizoval koaličným partnerov. Cítim veľkú mieru egoistických a individuálnych prístupov, tvrdí",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNUkduV3FBT1RZZGR2dHBVaGRZQ3NYa3NsZC1RWW5EUXNRTTRwT1Q3SXRtWDdFVXJ4VUwtRzhlNUdXalN4YWFLOTVKclFkMUh3VFlqaFFJTVBjRzlrTFJuNGRId3VONTVhSmFPRURJa3lTbWF1OWFma0ZOQm90d2luci0tYklTLThaeGZtMGd1Z3M3TTFJbVZZSmJLVkdFTmdHOHp5R0JxeFVldDhqamtIU3lKY04tQkZXRGF5aGVLUE9YcW1ta0tyZmRBUzF5S1YwUUtvcg?oc=5",
+   "isGoogleLink": true,
+   "source": {
+    "name": "HNonline",
+    "domain": "hnonline.sk",
+    "url": "https://hnonline.sk"
+   },
+   "publishedAt": "2026-12-19T19:46:00.000Z",
+   "firstSeenAt": "2026-12-20T00:27:51.347Z",
+   "categories": [
+    "politika"
+   ],
+   "image": "",
+   "summary": "",
+   "via": "googlenews"
+  },
+  {
    "id": "483fe3b251dde812",
    "title": "Americká vláda schválila Izraelu dodávky zbraní za asi sedem miliárd dolárov",
    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1QMlpOeFlSUVhRdjlhMHVhdERSLXNWOGpKR0xOajFCdWMyaFRUR0t6ZzF3eDhhOVl0eFI4Tmx4WEZnQWZkaWRKZV95Rml0NVBzNVhEbg?oc=5",
@@ -832,6 +1194,82 @@
    "firstSeenAt": "2026-12-19T21:53:28.456Z",
    "categories": [
     "politika"
+   ],
+   "image": "",
+   "summary": "",
+   "via": "googlenews"
+  },
+  {
+   "id": "6b6a83d0c609d475",
+   "title": "Americká vláda schválila Izraelu dodávky zbraní za šesť až sedem miliárd dolárov",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1Ub0tsOVNrN3B5T1VUVGxTMXVseVZEbTVySEx4WlJoYVRtZktJMFVNWm1XR09Oa3ZqMFVmNGpHNmxsOUNsTXN5TUhn?oc=5",
+   "isGoogleLink": true,
+   "source": {
+    "name": "Denník N",
+    "domain": "dennikn.sk",
+    "url": "https://dennikn.sk"
+   },
+   "publishedAt": "2026-12-19T19:44:19.000Z",
+   "firstSeenAt": "2026-12-20T00:27:50.787Z",
+   "categories": [
+    "politika"
+   ],
+   "image": "",
+   "summary": "",
+   "via": "googlenews"
+  },
+  {
+   "id": "4976ea8a5f233bc1",
+   "title": "LIVE prenos: HK SNV - L. Mikuláš",
+   "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNGFUcE1WYWMyQlVvR2hJMEJCWm9YVmQyYlJVVFpMNENwRGYzQlB5eGRZQ1FHUXcwRmNTNmRPTF91T3JxVFBfZ214Rk9OaWpPX2hfaG9GYlhSLU1YbGo0YW9wY1lMWFdZVGprdzRhSDhNNmgzZWp5LVNvOGo2WlN2TnpFNDVWZ01jdVE?oc=5",
+   "isGoogleLink": true,
+   "source": {
+    "name": "HokejPortal",
+    "domain": "hokejportal.net",
+    "url": "https://www.hokejportal.net"
+   },
+   "publishedAt": "2026-12-19T19:44:00.000Z",
+   "firstSeenAt": "2026-12-20T00:27:48.280Z",
+   "categories": [
+    "sport"
+   ],
+   "image": "",
+   "summary": "",
+   "via": "googlenews"
+  },
+  {
+   "id": "9f3c1a62f3431966",
+   "title": "Tomáš Tatar prekvapil: Hokej patrí medzi finančne náročné športy! Neuveríte, čo spravil",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPSEFXbXp3Q2ZjQjBadU4yUU9Ya2pUR1FOcnAxdWk2X0k1WFdjZF9xdjNZdHZ4QlY0MTdSZk1hbDBHRjZmN1ZFMlA0dF9xc1Nla1l2RVhuNGJORmVEYmVaN2NXZkZDT3FScU92Mk9TSmNVVUp6eHVrdzNoZFNJRGlfZWJVdHU3dUc0ZjFOZ05FRHl5SHlkNTJnWWhYSXhqbnZkeWxwbllPN0lVSDBQY1VMekR5QzlNMUU2SUo3TU5NLXZJdWlFSmdmdnRn?oc=5",
+   "isGoogleLink": true,
+   "source": {
+    "name": "Koktejl.sk",
+    "domain": "koktejl.azet.sk",
+    "url": "https://koktejl.azet.sk"
+   },
+   "publishedAt": "2026-12-19T19:39:22.000Z",
+   "firstSeenAt": "2026-12-20T00:27:48.806Z",
+   "categories": [
+    "sport"
+   ],
+   "image": "",
+   "summary": "",
+   "via": "googlenews"
+  },
+  {
+   "id": "63b783c0268dc8d0",
+   "title": "Podľa The Race by Horner na poste šéfa Ferrari Hamiltonovi neprekážal",
+   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPSXR2VllJOG1KanRWeC1pMDBXZW9YaHVuTW9JbjhsbGtqTlM1bXRLRFJiYVYtRHN1c2xLNzZQQlBDWnhjMWgzTTNwT0NrLTdBc2xXSmZ1dUxQdExUR2pHMXVWdVVhNGdjaFVVYmV1SDVRQWxQNkxnZlZJSFBVUUNzckxHZ1h0aV9hMWhTZkdRT2V5aUNfa2tPMDJSd3RTSjJqZEV5ZG53?oc=5",
+   "isGoogleLink": true,
+   "source": {
+    "name": "F1online",
+    "domain": "f1online.sk",
+    "url": "https://f1online.sk"
+   },
+   "publishedAt": "2026-12-19T19:36:27.000Z",
+   "firstSeenAt": "2026-12-20T00:27:47.661Z",
+   "categories": [
+    "sport"
    ],
    "image": "",
    "summary": "",
@@ -1020,6 +1458,25 @@
    },
    "publishedAt": "2026-12-19T19:20:23.000Z",
    "firstSeenAt": "2026-12-19T21:53:25.944Z",
+   "categories": [
+    "sport"
+   ],
+   "image": "",
+   "summary": "",
+   "via": "googlenews"
+  },
+  {
+   "id": "3e18886c1e762122",
+   "title": "Vypekanie na olympijskej pôde",
+   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQQTlWRnFFSmdPaE13cjZFU2pNcDBxVHFDWWNDR3hzSUE5TEtaTVJEVlU3eTg2VmszczNNY3I0WjhLdVhSSWNHOGs0MVJaQ0FaWkJpaXJoU3k5VjFOeVZIdXlQV1ZLSE1GQnBGVjRsTDZXMG9LYzZFaW8xQWtIa0M0UQ?oc=5",
+   "isGoogleLink": true,
+   "source": {
+    "name": "Rádio Slovensko",
+    "domain": "slovensko.stvr.sk",
+    "url": "https://slovensko.stvr.sk"
+   },
+   "publishedAt": "2026-12-19T19:20:21.000Z",
+   "firstSeenAt": "2026-12-20T00:27:48.279Z",
    "categories": [
     "sport"
    ],
@@ -1351,6 +1808,25 @@
    "via": "googlenews"
   },
   {
+   "id": "b32250aa6429e521",
+   "title": "VIDEO: Fantastická séria Slovana v Európe pokračuje. Doma zdolal aj lídra Jadranskej ligy",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcGUtUEdLcTA3U1pzdXRuVDlIdm9jWGdOYmhLRjB1TWM5LWxRN055WTVpa0VvTkIxY3lXeEd5SjVIbi1NSmU3SzFBYnFwN2pUSzg3OW9zRGxyU3JORjd6WUNxNGcwZFRodUJMZnUxbnItTWRhTFpTS2dZNXBVYjNVRllyVXBpRVpmYmpEOUUxbmQzSVBCYk9iMWs2WEJ0Qjl4OUExaVY3Y3BtcWlvSzQwTEpsaFhsaGpaTmlyVzZLQUNZUFo4aGVpR093?oc=5",
+   "isGoogleLink": true,
+   "source": {
+    "name": "Sportnet",
+    "domain": "sportnet.sme.sk",
+    "url": "https://sportnet.sme.sk"
+   },
+   "publishedAt": "2026-12-19T18:10:23.000Z",
+   "firstSeenAt": "2026-12-20T00:27:47.661Z",
+   "categories": [
+    "sport"
+   ],
+   "image": "",
+   "summary": "",
+   "via": "googlenews"
+  },
+  {
    "id": "c52087bd87c2ef54",
    "title": "Fantastická séria Slovana v Európe pokračuje. Doma zdolal aj lídra Jadranskej ligy",
    "url": "https://sportnet.sme.sk/spravy/basketbal-slovan-bratislava-buducnost-podgorica-vysledok-dnes-skupina-a-12-kolo-aba-liga-2026-2027/",
@@ -1465,6 +1941,25 @@
    "via": "rss"
   },
   {
+   "id": "c7d8dc6dee57f4d8",
+   "title": "Haaland naplno zabral. City ukončili dlhú sériu a dostali Arsenal pod tlak - Zahraničné ligy - Futbal - Športweb",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPN013X1VGMzNUTzczVWFHRFo0dWxKTjNwZGlPdlVTeW5kY04tazIzV01BZWJPRGxXSE1QTGhENGNBcmprMWJfWXBYUENSSF9Ody1UQnlGMDlDTk53SkJEZ1p5ZXpyMGxSem1aamJHQWxqWC1CajVOQnhsYk1ETjZSUWoyRlE0ZGNOMXJiNmJWdFlVOXFTdGVMQTVsRzBTUjRGMjRWV1JhOGE4MF9tM0NuT2tEc3Y4UDR4OGRibVFuRV9UQXdrVUVlZDh6X1B6ZDBlSEJGQkZYN2VlUQ?oc=5",
+   "isGoogleLink": true,
+   "source": {
+    "name": "Pravda",
+    "domain": "pravda.sk",
+    "url": "https://www.pravda.sk"
+   },
+   "publishedAt": "2026-12-19T17:49:56.000Z",
+   "firstSeenAt": "2026-12-20T00:27:47.661Z",
+   "categories": [
+    "sport"
+   ],
+   "image": "",
+   "summary": "",
+   "via": "googlenews"
+  },
+  {
    "id": "afa634dff04f5673",
    "title": "Dvaja Slováci bodovali, no s rozdielnymi pocitmi. Regenda pomohol zlomiť bezgólový duel",
    "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9yakxnT0NHeENjRUtGQ2VPb2tJOEJDU1pjaW81cHRzS3VBYnRNX0FCbEpyV2FQMGlmenR4a19xbngtZTNPcEluLUpCNnlEa1pkRTNJRzNNN1dzZFktR1d0a09ZUmJRX2JfX0lZd2tZaU1CdGFpVVg1TVM3SlV6Zw?oc=5",
@@ -1497,6 +1992,44 @@
    "firstSeenAt": "2026-12-19T18:41:31.594Z",
    "categories": [
     "sport"
+   ],
+   "image": "",
+   "summary": "",
+   "via": "googlenews"
+  },
+  {
+   "id": "391db4a050faa8a6",
+   "title": "Nemecký minister zahraničia vyzval na užšiu spoluprácu s Čínou",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOSXp4UENhOUtPZlRnMlMwQkJNOVJvX2szX3dXa2h5Y3FkcXlWVzJGN05mNHBfWTdTV3dnWUJiTmxGQ2pUQjhBOVFxZ3FWZHVNdXk4dXZGN3JFdkdfZ0tUNzUzbWVhai16VjN6a01fSnZSdFphV0p1ak1uWlVVbnVpMDBGeGYwbjJFb3QxNWRmVzRMYnAyNlp3?oc=5",
+   "isGoogleLink": true,
+   "source": {
+    "name": "Marker.sk",
+    "domain": "marker.sk",
+    "url": "https://marker.sk"
+   },
+   "publishedAt": "2026-12-19T17:44:16.000Z",
+   "firstSeenAt": "2026-12-20T00:27:51.347Z",
+   "categories": [
+    "politika"
+   ],
+   "image": "",
+   "summary": "",
+   "via": "googlenews"
+  },
+  {
+   "id": "b69d36ae203dd181",
+   "title": "Vyhlásenie Putina po Ficovej návšteve v Moskve: Slovensko je pripravené...",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQMmI3Wkc0ZnpzU3p1UU1vaDdXS1gzZ3J4aTVkQXJFZFVzVDdPLXducFlYU21PeU84MjJYa0RaZDU2WE84VlB5VFNpTE9RTFJnbFF5cG9sbjFXT3JxU0l0UTdJeUpCcVI1UTRFbmdjMUJXUmY3RmZKV2lzYUZxbnJNcFU2ODZQQ0d2M0NnalViSWFDemFxTUxQclZxWHh4MTFoTGZkWTVPVU9ZbTh1Ul9LdzhFTXhFWGFN?oc=5",
+   "isGoogleLink": true,
+   "source": {
+    "name": "Koktejl.sk",
+    "domain": "koktejl.azet.sk",
+    "url": "https://koktejl.azet.sk"
+   },
+   "publishedAt": "2026-12-19T17:39:32.000Z",
+   "firstSeenAt": "2026-12-20T00:27:51.347Z",
+   "categories": [
+    "politika"
    ],
    "image": "",
    "summary": "",
@@ -1672,6 +2205,25 @@
    "image": "",
    "summary": "V Leverkusene dohrávali hostia duel od 63. minúty o desiatich a tri góly inkasovali v závere zápasu.",
    "via": "rss"
+  },
+  {
+   "id": "abe4a9521d7bedfc",
+   "title": "Hladiny prudko rastú, sneh sa vo veľkom topí. Meteorológovia teraz varujú pred povodňami",
+   "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWWQ2VUk1bWhwQVNFYWhGdnFSNV9GWHk0RlV1UDMwU0RObHVBVHN4VmN2aUZRd0txMlpmRzVfOVB6RWdKUGJJNlVpLUJEaXlCLTF3ZUFjZmg2OU1mRkJnVGZFVnV3TmlfTXdJTlkteVI1ZXVHOTBhVURBeGlFeW12ajdnbFhfeDcyRkJuWE9jV2NKOW9VSmtwNUVIdFVwNDhJSW1GQVB6ZVRiSzAzSGpNdVV2Wlc2Zw?oc=5",
+   "isGoogleLink": true,
+   "source": {
+    "name": "iMeteo.sk",
+    "domain": "imeteo.sk",
+    "url": "https://www.imeteo.sk"
+   },
+   "publishedAt": "2026-12-19T17:14:36.000Z",
+   "firstSeenAt": "2026-12-20T00:27:49.546Z",
+   "categories": [
+    "politika"
+   ],
+   "image": "",
+   "summary": "",
+   "via": "googlenews"
   },
   {
    "id": "8cc506d1aebbacd8",
@@ -1973,6 +2525,25 @@
    "firstSeenAt": "2026-12-19T18:41:36.823Z",
    "categories": [
     "politika"
+   ],
+   "image": "",
+   "summary": "",
+   "via": "googlenews"
+  },
+  {
+   "id": "4da3a69f58be95a8",
+   "title": "Test PlayStation VR: Sony konkurencii vypálilo rybník",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNX0hWcGVWSUYteXdUQ1gwUllfU1VoSlh1QjM0RVdCX2tmNFlJVUlXaFdkbjdoV3JnbnpFQWhjQ1dTZUVHM3Q4dG9BYkcwOXFVVEhnV3NRYWI5Z3hVSjFSWF9IXzQ3M2tkMkd2UEp2UlFCM2M1QldFSXhtb0RaMU5MbFRObEFJdENZV0ZPUXJHYnJDWkZhazByWHlOaVpnRFJqMUFDTHgzWDBLSlE?oc=5",
+   "isGoogleLink": true,
+   "source": {
+    "name": "Živé.sk",
+    "domain": "zive.aktuality.sk",
+    "url": "https://zive.aktuality.sk"
+   },
+   "publishedAt": "2026-12-19T16:19:06.000Z",
+   "firstSeenAt": "2026-12-20T00:27:52.533Z",
+   "categories": [
+    "ryba"
    ],
    "image": "",
    "summary": "",
@@ -2585,6 +3156,25 @@
    "image": "",
    "summary": "Pred žrebom boli slovenské hádzanárky nasadené do druhého koša. V baráži ich čaká Čierna Hora, ktorá na tohtoročných ME obsadila konečné deviate miesto s bilanciou štyroch víťazstiev a troch prehier.",
    "via": "rss"
+  },
+  {
+   "id": "a2ae7052d8656a67",
+   "title": "Tisíce áut musia do servisu, na vine je najmä posypová soľ. Týka sa to aj vás?",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1qRXBmcWtrNXhkcUR1WjFJWUUxem1KMTh1dE5sSnBxX2d6a2NaenJwSTBWS21SQ183cFRJU2dIM1dnbGRRekZxX0dWTWltaVJCSnNYUnFqZXBIU3hoSlJRWFdzYldyNldleXU1R0lKMTZzMklJdG82Qg?oc=5",
+   "isGoogleLink": true,
+   "source": {
+    "name": "TECHBOX.sk",
+    "domain": "techbox.sk",
+    "url": "https://www.techbox.sk"
+   },
+   "publishedAt": "2026-12-19T14:53:55.000Z",
+   "firstSeenAt": "2026-12-20T00:27:45.122Z",
+   "categories": [
+    "ekonomika"
+   ],
+   "image": "",
+   "summary": "",
+   "via": "googlenews"
   },
   {
    "id": "18a86b5e8223d304",
@@ -3290,6 +3880,25 @@
    "via": "rss"
   },
   {
+   "id": "92d91ffc77292a2e",
+   "title": "Austrálsky parlament - Najnovšie články - strana 15 - na Plus JEDEN DEŇ",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBKb2lfOXpVWUE3SzUzNTlsNnNZcXdIZTIxaktXNUh4a0djWUZVS0ZSMm8ydUpNNDdCaERSQklMQmt6c2V1T3ctYzhmeGRXTHRNU184aU5Ed1o4dzZ0b09Z?oc=5",
+   "isGoogleLink": true,
+   "source": {
+    "name": "Plus JEDEN DEŇ",
+    "domain": "www1.pluska.sk",
+    "url": "https://www1.pluska.sk"
+   },
+   "publishedAt": "2026-12-19T13:39:35.000Z",
+   "firstSeenAt": "2026-12-20T00:27:50.788Z",
+   "categories": [
+    "politika"
+   ],
+   "image": "",
+   "summary": "",
+   "via": "googlenews"
+  },
+  {
    "id": "42b5663e933b1c0c",
    "title": "Avizovaný prestup sa potvrdil. Slovenský stredopoliar posilnil Viktoriu Plzeň",
    "url": "https://sportnet.sme.sk/spravy/futbal-sebastian-nebyla-prestup-jablonec-viktoria-plzen-cesko-chance-liga-2026-2027/",
@@ -3613,6 +4222,25 @@
    "via": "rss"
   },
   {
+   "id": "791bd78499f2c080",
+   "title": "Drucker si o ceste premiéra do Moskvy myslí svoje: Na plné ústa povedal názor v diskusnej relácii",
+   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPS3FHZ211VDdFVDhhYmt2bUZWcnJGWVo2ZkFBQVhVeGg2MGt0SkpfNVdRdlpfOEpwT2xKN3RQNE5qQ2QzekpBcTVHanlnVC10aW5EeFJaTFlQc2FlODViR0dtNXVtc0w5MWM3TWtYbW0xTmZqRDNKRWZUQVlDZlViMTFYQ0NGdUlSN1pCeklCcmVsa3lNaFEzUlZ2WllwSk1RVzBKZ3F3dTJRS0M3ZG1ZWTZBaGlzMUtwdnJaUUhsRFRXU1MyZ0VLVnNVcFY2ZnlRZGxiMTlHRklVWW8?oc=5",
+   "isGoogleLink": true,
+   "source": {
+    "name": "Koktejl.sk",
+    "domain": "koktejl.azet.sk",
+    "url": "https://koktejl.azet.sk"
+   },
+   "publishedAt": "2026-12-19T12:54:26.000Z",
+   "firstSeenAt": "2026-12-20T00:27:51.347Z",
+   "categories": [
+    "politika"
+   ],
+   "image": "",
+   "summary": "",
+   "via": "googlenews"
+  },
+  {
    "id": "b911426f2d30fbf3",
    "title": "Nástupný plat učiteľa takmer 2 100 eur? Drucker predstavil plán, ktorý má zmeniť odmeňovanie v školstve",
    "url": "https://www.pravda.sk/spravy/domace/clanok/2101383-nastupny-plat-ucitela-takmer-2-100-eur-drucker-predstavil-plan-ktory-ma-zmenit-odmenovanie-v-skolstve",
@@ -3630,6 +4258,25 @@
    "image": "https://prvd.sk/cdn/2026/10/21/2549479/4x3-medium/drucker.jpg?v=T/w",
    "summary": "Kompenzačný príspevok pre učiteľov by sa mohol v budúcnosti automaticky valorizovať. Má naň ísť 1,5 percenta z celkového rozpočtu na mzdy pre celé regionálne školstvo. Príplatky by mali zohľadňovať regionálne rozdiely a…",
    "via": "rss"
+  },
+  {
+   "id": "4bcb6ec4199bd659",
+   "title": "Futbal: Liga národov UEFA Streamovanie Futbal",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNkIxZ0JyZVplNHltVWpWMmlESlRJT29VYWUxTUtWWndvd3prWkFSMGhkbnZNQ2ZXUUFWOTk0QWkxc3ppMWVqUkdmd1lvU0hvY2dMSk9yWlFfbkdZdXREZGZkbnlZNjVZSmRSUTBhdjI2YkMwczBWOHFhQzU2WF95ZlZUWnFZd3lmdHhLZmNvWm1uWTh6U084eA?oc=5",
+   "isGoogleLink": true,
+   "source": {
+    "name": "CANAL+",
+    "domain": "canalplus.com",
+    "url": "https://www.canalplus.com"
+   },
+   "publishedAt": "2026-12-19T12:45:08.000Z",
+   "firstSeenAt": "2026-12-20T00:27:48.280Z",
+   "categories": [
+    "sport"
+   ],
+   "image": "",
+   "summary": "",
+   "via": "googlenews"
   },
   {
    "id": "26c810b882f81d65",
@@ -4312,6 +4959,25 @@
    "firstSeenAt": "2026-12-19T14:27:23.697Z",
    "categories": [
     "politika"
+   ],
+   "image": "",
+   "summary": "",
+   "via": "googlenews"
+  },
+  {
+   "id": "856dee23ade11fcd",
+   "title": "Slovensko vs. Luxembursko",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQbXFrT095ZFE5UndNX283Zng5MDI3YmJKXzlmQ3Z0bnVUQ29MT1lQVmdpeWlFb0UwR1AyNUp3Zk9hdkVaR1JxZUsyLW1kMmtsdUJ0ZGdfYWRENjlnQkpPWGhtb0VoaDlNQ0xFQUZhS2tTVkpyYVhWM1VqX1lJdVVTdE11azZqVEtla3ItZHhqNC05TXAyZFJ4U1lhWmF0eEFNdnRmQzZKUUUtaGdXSGs3enVLMm8tcWZvbEVTNlNhbEY3QktncXk5VFFIWEJLbW5TUFZmZQ?oc=5",
+   "isGoogleLink": true,
+   "source": {
+    "name": "tnlive.sk",
+    "domain": "tnlive.sk",
+    "url": "https://tnlive.sk"
+   },
+   "publishedAt": "2026-12-19T11:16:33.000Z",
+   "firstSeenAt": "2026-12-20T00:27:48.280Z",
+   "categories": [
+    "sport"
    ],
    "image": "",
    "summary": "",
@@ -5515,6 +6181,25 @@
    "via": "rss"
   },
   {
+   "id": "ba720848d85ff7f3",
+   "title": "Austrálsky parlament - Najnovšie články - strana 9 - na Plus JEDEN DEŇ",
+   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5icTZUeFNuVWtOcncyWXhCa0FMQTFEbDZScjd2SlY5R1hOMjhzNUExR0VPbG9SLWkxWHZhRTlYck94WnhnemNYUGpocHlmbGZKMk03MnJuS0hRUTJBWnc?oc=5",
+   "isGoogleLink": true,
+   "source": {
+    "name": "Plus JEDEN DEŇ",
+    "domain": "www1.pluska.sk",
+    "url": "https://www1.pluska.sk"
+   },
+   "publishedAt": "2026-12-19T09:26:46.000Z",
+   "firstSeenAt": "2026-12-20T00:27:50.788Z",
+   "categories": [
+    "politika"
+   ],
+   "image": "",
+   "summary": "",
+   "via": "googlenews"
+  },
+  {
    "id": "c5f06c67158a27ca",
    "title": "Namiesto súboja europoslancov ostrá hádka s moderátorom. Zavřel navrhol debatu s Mazurekom ukončiť",
    "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPcGtuNHl0TGgwWlhpck9HM256MUlzNWFYUnBidlFxXzlxYllqYTBkcjhtaXVEMDZ1WjNCRUJPSFYtM0V4eWMxd3p3SFR1Mk53ZnhFOS1Bako1cTBpR3JsQlI2SlFDZ2Z6QV9GanhsNG1ZbmoxelVsVURVU2VvRjktZXlmMnBNZVJYWlExQVRYdjhUOW91T0hsYlZISGd6R2ctVjE0Yy1TT2lwWnpicmFMempBRFFneG1RZVUyUEI0QlY4LV9LblVsLW9xak8yV2laZTRBc0NIeWxrWWxPVjZPWA?oc=5",
@@ -6485,6 +7170,25 @@
    "via": "googlenews"
   },
   {
+   "id": "3c734d653d2c6e38",
+   "title": "Už aj toto dojčenské mlieko sťahujú z trhu, predávalo sa na našich pultoch: Bola však potvrdená prítomnosť toxínu - nepoužívajte ho, Fotka č. 9",
+   "url": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQYVp2eVA5MjZqS1VuUGFiNEpuT2ZpNUtUTXp5dWJqdlBkQmFBV2hJM1dZNlRici1hbFV3T0JaRXloZlRqTEFTbUtqWEtBbllfWHpiMXVqMkNGVTNpcFRDcXVaVjJJMlgwU0Z1V3AweVgxSGotTE83ZzNaeHdRc1RjOXo3Ti1zd204TkNJUVBpdURFUHNlRW01STN4YkRTUzNmam54VnN1UXFTQTVUZVFjX09Va29ETUJHOWpqczlYODRxRXRkYzd5aHdRY0xqN1MyMW40WDFiSE5PS21pNl92VnJ6US12Yktub3RjVmJwOWprLTFGWFc5TTB4ZVA4OXRrMzF5Vms4R0JVR1Z2ZDJEdDRHdw?oc=5",
+   "isGoogleLink": true,
+   "source": {
+    "name": "Najmama.sk",
+    "domain": "najmama.aktuality.sk",
+    "url": "https://najmama.aktuality.sk"
+   },
+   "publishedAt": "2026-12-19T08:17:38.000Z",
+   "firstSeenAt": "2026-12-20T00:27:43.680Z",
+   "categories": [
+    "marketing"
+   ],
+   "image": "",
+   "summary": "",
+   "via": "googlenews"
+  },
+  {
    "id": "9d4f5ec3eb5e1bc2",
    "title": "PS dostalo pokutu za neskoré zverejnenie pôžičky",
    "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTkZhQUdnelBaV1BsbzExb09kN1l4d0huTldFN0w4M2JFeXpweE9JY00yX0I3MXBDbUEzMndXdXcydWNCMndPMGl4Yy1yRXBMTy1tb2syOW4tbHBlelF5S21Dd1d1Q2FxWk9ETkZEd0VmY2RLaUVIcUQ5OVJiQUtTS1Nn?oc=5",
@@ -6992,6 +7696,25 @@
    "firstSeenAt": "2026-12-19T14:27:24.300Z",
    "categories": [
     "politika"
+   ],
+   "image": "",
+   "summary": "",
+   "via": "googlenews"
+  },
+  {
+   "id": "1c02b4dba48fe5c1",
+   "title": "Juraj Slafkovský patril k najdôležitejším hráčom na ľade, radosť mu pokazil kolaps Montrealu",
+   "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQUjMyVnNfaEs5WFVhSnVPVEcyQmZKSHVsQkcwU0dZWHBGdnBLQl9IQTkwbjYyZ1lXYUdJTW5HUW0xTDNNZVBObXBSSkNEVE9PMVB6cDgzeGZxZ1RQQS1paHlCY1kzLVAtdXlNQTJNYTh0eFYwczdIZlBaTVZSd0V0TlN1WVJNLXVLMU5KSWliRGpWSjNCYjlXT21ZdUQ1TmNxT0xCczFnVkZkcnI1?oc=5",
+   "isGoogleLink": true,
+   "source": {
+    "name": "Šport.sk",
+    "domain": "sport.aktuality.sk",
+    "url": "https://sport.aktuality.sk"
+   },
+   "publishedAt": "2026-12-19T07:27:46.000Z",
+   "firstSeenAt": "2026-12-20T00:27:48.280Z",
+   "categories": [
+    "sport"
    ],
    "image": "",
    "summary": "",
@@ -8370,6 +9093,25 @@
    "via": "googlenews"
   },
   {
+   "id": "ed2a0dd5c6e5db0f",
+   "title": "Zarába 30-tisíc a Slovensko zapredal, sťažoval sa šéf SNS. Premiér Fico ho nepustil k slovu, Maroša Šefčoviča si presadil mocou - fotogaléria 1",
+   "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPbnlBRU45T0hUTFFvSXhvYlc0ODl1ei1EWFBQX0FjTjY5YThfR1JpTkxlYmktM3dWdkhSbzZyeHNIdkR4UFNLRGY2NndIemZvN1BSSnhEWUpBUmRpZUd5MEp2YnlqaVlZX1pDbUlRODlWcFZlRDgtSDNIcXZCcUhwS1lENFBDQlpKWTVmM1M1WWR5Z3Q5bDlNSFN2akNaZVlUNTB4U3p3WVRDVmdIX2ZjcWZMNU5wYTcwZmp3Y1BLZXZHRDNlcHMwVUdjQmlxcDgxQlpGN3hlMjJPNlNqT21idk9PMGthVTViMkZIamxpR0dORmxzcVpxLWVUUk1NRkFGUlE?oc=5",
+   "isGoogleLink": true,
+   "source": {
+    "name": "Aktuality",
+    "domain": "aktuality.sk",
+    "url": "https://www.aktuality.sk"
+   },
+   "publishedAt": "2026-12-19T04:38:33.000Z",
+   "firstSeenAt": "2026-12-20T00:27:51.347Z",
+   "categories": [
+    "politika"
+   ],
+   "image": "",
+   "summary": "",
+   "via": "googlenews"
+  },
+  {
    "id": "20f851d364b01772",
    "title": "Prezident Zelenskyj o pekle na Ukrajine: Donbas je úplne zničený!",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQbG50T09ILVNiZE0tUWlzZU0zQUJVZEkxdXNySllLZDdLbEVQMmNsRDlLb0dINnNpcVVlQjY3Z19Nd1dTclYzS3lPdUhkR3cyeWtXZGl5Z0p4OXl6Q0ZsOW8wN2x1N19SZnIxNURaNndhcUM3blNHRXV2c1lyNUFfeGZjdkZKNlhJRTdTQlRiLUxhUFNZMjNlZnU4VktkYzdXc3V5TmpKeGktVkwtNVJ3?oc=5",
@@ -8655,6 +9397,44 @@
    "via": "googlenews"
   },
   {
+   "id": "c829d6cb67287a8e",
+   "title": "Lekárovi Visolajskému praskli nervy, zdravotníci odmietajú suplovať SBSky: Keď zaútočili na pána premiéra, nikto mu nepovedal, že bude mať kurz sebaobrany!",
+   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQU29vUFp2SU1PMVNEbTdjNXhiSUxISjFpWUhOTi03Mk1tbF84ZWdPMEMwVVg1NXFXZjB6d3B3S1FtU0xyY0prWkdua3ZZZlk3Y01yZ3RNQVlCTlU2NW9Oa3BGcnVSMF94dFJIQUtFSG0yczVfYUlNVUlZUmxrZ05xdTdINDU5bFFRZjdmX2tyNGxzZ2NRVnp3am1GZnhjX2o4MGdINFFMMDdMREhQOGZ2OEc0ZVdOaEVSTkRvam9reWhaamVZQ3pIZUxmNl9NLVo4dkdpeGx1SGpaQ0hKQXZKT182dU1RVjVLWGIwdy1kMGtRVkg1Mi03MU1LcHNkWXdGZ0hDa21FRTludkJaMThFSk9Ua2pZVllTSnQzVHV4NXF3elk?oc=5",
+   "isGoogleLink": true,
+   "source": {
+    "name": "Koktejl.sk",
+    "domain": "koktejl.azet.sk",
+    "url": "https://koktejl.azet.sk"
+   },
+   "publishedAt": "2026-12-19T02:29:57.000Z",
+   "firstSeenAt": "2026-12-20T00:27:51.347Z",
+   "categories": [
+    "politika"
+   ],
+   "image": "",
+   "summary": "",
+   "via": "googlenews"
+  },
+  {
+   "id": "35c25429ee912bd6",
+   "title": "Kamenického výrok o džeme vytočil Anku Bučkovú do vývrtky: Odkaz ministrovi!",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNV0R5c2xFZ3ByaHN0bi1uZ0EzTEJEMkpmQUJJZzhMNkpvZU8tZlJTeVE2bnhDaDVZSURWQld0RXM1VnQ0OU1iSFlibGw2Z3BtYzhYdUQ5QTJDcGd6VzMya1FvenNwV3lYQXVpd1lTeXZTSTZLVUxOMnlRQ0xEczdvQjdVdHNoTTR1TVZEMGszeDNJQ0JIby1pLUhfc3NfV3ZFMy0wZVRhOUpWcW5ZN1FsTFhHWkpVS29iY3hheg?oc=5",
+   "isGoogleLink": true,
+   "source": {
+    "name": "Koktejl.sk",
+    "domain": "koktejl.azet.sk",
+    "url": "https://koktejl.azet.sk"
+   },
+   "publishedAt": "2026-12-19T02:25:02.000Z",
+   "firstSeenAt": "2026-12-20T00:27:51.347Z",
+   "categories": [
+    "politika"
+   ],
+   "image": "",
+   "summary": "",
+   "via": "googlenews"
+  },
+  {
    "id": "9d02355c21b8d894",
    "title": "História",
    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBTTUNINXZUclE1Y29ULS1LYmk5cmlXWUZoZ2E1VDMyeW0yWUU1UkY1SjRZSWdhanhteEF0S1BENWtlaUNvUUNjaWs0SC1lVkx5S1E?oc=5",
@@ -8921,6 +9701,25 @@
    "via": "googlenews"
   },
   {
+   "id": "c11d881bfea3929c",
+   "title": "Na tuneli Višnové zarábali firmy blízke daňovým funkcionárom - fotogaléria 1",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNN2FMSkFaVXJqWTNFeGNiQWNubTQtY00zTldvTUh4UGVRNnRHMW9DSlhnU2FCdi1tLWhBdjlhSVZLWlU2cVZTMVVHSDZtUHdnVWxiWlI2bE45SnNIWkEyQmNheGg2c2FWSGpXdmtNNGdPcXRkSmxkcE1COVUwbnk2THRaaFlILUQ2OGRJQ0p3ZmNwS01LS1g2RGw4S1VsOUZpbEtsNTVzMHNkaW1uMkdQT3dpSVBOZzc5dXVZeThPeXNhTVdkaDktc01qVW1lT2lYMWJHT1ZXMA?oc=5",
+   "isGoogleLink": true,
+   "source": {
+    "name": "Aktuality",
+    "domain": "aktuality.sk",
+    "url": "https://www.aktuality.sk"
+   },
+   "publishedAt": "2026-12-19T00:29:04.000Z",
+   "firstSeenAt": "2026-12-20T00:27:46.842Z",
+   "categories": [
+    "ekonomika"
+   ],
+   "image": "",
+   "summary": "",
+   "via": "googlenews"
+  },
+  {
    "id": "f221b6025775f158",
    "title": "Všetci ich chcú pod stromčekom: Uhádnete tie najznámejšie značky vianočných darčekov? Otestujte sa! (kvíz)",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPRnF6TjJCc0pZRmp6cmQzelE3RkpxaWhXVDZ6aE1ZdTR1cVowVzB4cXNpVTZOMmFOUmN4dFJOalRGY1hqN3UxNE55Z2dLOWdZa0dLNEtKa0JCMkdRLUNmVi04NzNLSTVIV18yLTFrTmpfTUZzQWY3RENEcTdOQUtjMWJGWkd3VjRlTDc0UFdmWG9BVzRhZ2VNUU5mRUFLWjFRVWE3a0dKNDZibXhTT1c5THZMQkxHdkZ1TTM0NEQzMmlEeXU2SFVfRmhhTDRKTHhJTi1DTA?oc=5",
@@ -8933,7 +9732,8 @@
    "publishedAt": "2026-12-19T00:28:46.000Z",
    "firstSeenAt": "2026-12-19T08:21:46.608Z",
    "categories": [
-    "ekonomika"
+    "ekonomika",
+    "politika"
    ],
    "image": "",
    "summary": "",
@@ -9524,6 +10324,25 @@
    "firstSeenAt": "2026-12-19T08:21:54.495Z",
    "categories": [
     "ryba"
+   ],
+   "image": "",
+   "summary": "",
+   "via": "googlenews"
+  },
+  {
+   "id": "b00b3035db946645",
+   "title": "Švajčiari šokujú: Novinka nemá ani tri metre, no zmení sa na štyri rôzne autá",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVER1aFV3VTd5Y2dIeU1lcHBsLUxoV055U0c4NkszOW5SYjd3c3lRTThwWmpSd3Q4Y2FONDJfdERxQlBGSjh2MVdfNTlRa2M3cG5ZVHhyeGlhNlFrT2lCMVY3UWdVUG8xZC01aEZJRFVPOGtZN0JxeFBiRGUyZVZka3c5WS1yNFNlaF8tTFdzNGROWmVCN01CZDFZSUo2MFVTaFQxdGFqbW5uX0syV29tX0w2WXE0T3Jj?oc=5",
+   "isGoogleLink": true,
+   "source": {
+    "name": "HNonline",
+    "domain": "hnonline.sk",
+    "url": "https://hnonline.sk"
+   },
+   "publishedAt": "2026-12-18T23:00:00.000Z",
+   "firstSeenAt": "2026-12-20T00:27:45.122Z",
+   "categories": [
+    "ekonomika"
    ],
    "image": "",
    "summary": "",
@@ -12668,6 +13487,25 @@
    "via": "googlenews"
   },
   {
+   "id": "4af8bc06346bf0db",
+   "title": "IIHF odchádza s dlhým nosom: Ruské tímy sa s okamžitou platnosťou VRACAJÚ na šampionáty",
+   "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNT3NmYk9odEZDeXVDMTYwUzJDSXdQeko1Q1c0OElFVXVpNzFHMXhqQ05vZWVfNTlOSmJTelhmQ2ZUNC1tbnNkSUh4dGNjeGx4aHZlZ25NQmhhdnB0RC1RckxUOU5fT2NrQU5vMlI1UHNNdUx4UWpNLTlzZnFiZkh1SmY4dHYtSWNGVGZOM1VsSFFoRF9EckkzaU4wN2VWcWhuSkVJUmRYNVc2dzRYaWJZWFpOaEZac1F4b1VzcA?oc=5",
+   "isGoogleLink": true,
+   "source": {
+    "name": "Sportovy Cas",
+    "domain": "sportovy.cas.sk",
+    "url": "https://sportovy.cas.sk"
+   },
+   "publishedAt": "2026-12-18T17:59:38.000Z",
+   "firstSeenAt": "2026-12-20T00:27:47.661Z",
+   "categories": [
+    "sport"
+   ],
+   "image": "",
+   "summary": "",
+   "via": "googlenews"
+  },
+  {
    "id": "8c13b1d301736104",
    "title": "Nepríjemná škvrna na fantastickej sezóne. Anglický regulátor začal vyšetrovať Hull City",
    "url": "https://sportnet.sme.sk/spravy/futbal-hull-city-obvinenie-pouzitie-stadiona-ako-zaruka-za-uver-premier-league-2026-2027/",
@@ -12704,6 +13542,25 @@
    "image": "",
    "summary": "Nový balík sankcií Európskej únie zakazuje tímom a športovcom reprezentovať Rusko na športových podujatiach v členských krajinách.",
    "via": "rss"
+  },
+  {
+   "id": "297697e5eacb7738",
+   "title": "Ficova vláda by mohla hekerom rovno rozoslať pozvánky, píše Zoltán Szalay v Newsfiltri",
+   "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE54Z0ZUcS1iSW9YSmUxTWU4d191SGE0dGpRM01kM000ZENsUjFBRDlua18tbENQRDNWS2ZZRjcwbUxzOVNwRE1ic0Fn?oc=5",
+   "isGoogleLink": true,
+   "source": {
+    "name": "Denník N",
+    "domain": "dennikn.sk",
+    "url": "https://dennikn.sk"
+   },
+   "publishedAt": "2026-12-18T17:54:47.000Z",
+   "firstSeenAt": "2026-12-20T00:27:50.787Z",
+   "categories": [
+    "politika"
+   ],
+   "image": "",
+   "summary": "",
+   "via": "googlenews"
   },
   {
    "id": "b7da37de3b398b95",
@@ -12799,6 +13656,25 @@
    "image": "",
    "summary": "Odkúpením existujúcej kontrolnej infraštruktúry sa podľa NDS minimalizujú aj riziká dodatočných nákladov.",
    "via": "rss"
+  },
+  {
+   "id": "0a63e754f59299e1",
+   "title": "Mýto prechádza do rúk štátu, zjednali zľavu päť miliónov. Dopravcovia si musia vymeniť jednotky",
+   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxObzNMd0lyOGhmZHBYWU9UZVRWS295SDYtbDJic2ZSaUdPMnZKWklyblE5Tld6T2RMVFJzQnU4ZUJMNDA5YTZucjZhbG0tV2RsV0xqUHR3WnJUb1hfdXZHWF9rNDVSSlBqRE9oTEVZV0RjaFBmZlBMQzZYNGFpVmJybUtTVXZLZGNqZ1lsZ0tTVmJ4UUYwRkRTbHNXNUFvZnY4Y0R5OUdCc2lEY1VqbTZGQ0Y0REh3eWNqdld4SWZ1akVQVHZQZGZOQ0FKcUVSWVpvLTBtSw?oc=5",
+   "isGoogleLink": true,
+   "source": {
+    "name": "TA3",
+    "domain": "ta3.com",
+    "url": "https://www.ta3.com"
+   },
+   "publishedAt": "2026-12-18T17:47:50.000Z",
+   "firstSeenAt": "2026-12-20T00:27:45.662Z",
+   "categories": [
+    "ekonomika"
+   ],
+   "image": "",
+   "summary": "",
+   "via": "googlenews"
   },
   {
    "id": "e22ce0d67e0b41f2",
@@ -12954,25 +13830,6 @@
    "via": "googlenews"
   },
   {
-   "id": "d4ffebe5787b6afc",
-   "title": "VIDEO: Unikátny zážitok v srdci Slovenska. Pohľad na vianočné mesto si môžete vychutnať zo šikmej veže",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVDQ1T3prazMxZnFiUEtlLU1ST0cwQkw5UTVLRmUyalE2d2lvYVpveDQxLWF0V0dCTEZtOWxZSi1OdzAwVjRySlZLMGpmOGU1bDFfU0p2QjRhSlF4UzhHZnZJbW5oX3VGaWkxNWFxdUEyRnRsamVvSmt4NGxpVGJlZGdqVG9sX1NSLTZIemlMMEJvVXp5WU9ZaXNLZmZLNnlqVlBnUl9ESTNKZEtDakFlbWppOG9WbFRKVnpCamMzMTU2UEJ4VTBubTZqQVFsVWNzcHBQdGtSUVBNWHN5NkxQdkp4WGRsYUE?oc=5",
-   "isGoogleLink": true,
-   "source": {
-    "name": "Pravda",
-    "domain": "pravda.sk",
-    "url": "https://www.pravda.sk"
-   },
-   "publishedAt": "2026-12-18T17:24:44.000Z",
-   "firstSeenAt": "2026-12-18T23:00:26.933Z",
-   "categories": [
-    "politika"
-   ],
-   "image": "",
-   "summary": "",
-   "via": "googlenews"
-  },
-  {
    "id": "7afc337f8aac48ad",
    "title": "Polícia počas predvianočného víkendu posilní hliadky na celom Slovensku",
    "url": "https://www.sme.sk/domov/c/policia-pocas-predvianocneho-vikendu-posilni-hliadky-na-celom-slovensku",
@@ -13063,6 +13920,25 @@
    "firstSeenAt": "2026-12-19T08:21:48.352Z",
    "categories": [
     "ekonomika"
+   ],
+   "image": "",
+   "summary": "",
+   "via": "googlenews"
+  },
+  {
+   "id": "d4ffebe5787b6afc",
+   "title": "VIDEO: Unikátny zážitok v srdci Slovenska. Pohľad na vianočné mesto si môžete vychutnať zo šikmej veže",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQVDQ1T3prazMxZnFiUEtlLU1ST0cwQkw5UTVLRmUyalE2d2lvYVpveDQxLWF0V0dCTEZtOWxZSi1OdzAwVjRySlZLMGpmOGU1bDFfU0p2QjRhSlF4UzhHZnZJbW5oX3VGaWkxNWFxdUEyRnRsamVvSmt4NGxpVGJlZGdqVG9sX1NSLTZIemlMMEJvVXp5WU9ZaXNLZmZLNnlqVlBnUl9ESTNKZEtDakFlbWppOG9WbFRKVnpCamMzMTU2UEJ4VTBubTZqQVFsVWNzcHBQdGtSUVBNWHN5NkxQdkp4WGRsYUE?oc=5",
+   "isGoogleLink": true,
+   "source": {
+    "name": "Pravda",
+    "domain": "pravda.sk",
+    "url": "https://www.pravda.sk"
+   },
+   "publishedAt": "2026-12-18T17:15:58.000Z",
+   "firstSeenAt": "2026-12-18T23:00:26.933Z",
+   "categories": [
+    "politika"
    ],
    "image": "",
    "summary": "",
@@ -15635,6 +16511,25 @@
    "firstSeenAt": "2026-12-18T19:29:13.821Z",
    "categories": [
     "sport"
+   ],
+   "image": "",
+   "summary": "",
+   "via": "googlenews"
+  },
+  {
+   "id": "ff1d9b425b90448c",
+   "title": "Prezradili miesto, kam presťahujú Rómov z Kolačkova Unimobunky postavia za obcou, nedá sa tam dotiahnuť vodovod. Treba vybudovať novú dedinu, vraví starosta",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNYThCTHZqSTN2R0diUWdrUFlJX3VMYWJQV2Z4SlVtTERTc3hzaV9MQURYVXhzMmJoVkh0MlkxbjRleTRzUlQxZ0lkUGFWNDhkVFhPTmhJNjZYNTZweTIxQmVWQzQ1WGlQa1pRUXRKZVROOG9nNVJBQnU2dGh5QnBCekVKUnNRWkUyTDdPSDU0MGNOMzhXa0g1djRQYkVYX0RSLUd4YmNZXzgwa2FvZEw0OXdjN256OHc4MjdlN2VDSQ?oc=5",
+   "isGoogleLink": true,
+   "source": {
+    "name": "Postoj",
+    "domain": "postoj.sk",
+    "url": "https://www.postoj.sk"
+   },
+   "publishedAt": "2026-12-18T14:46:12.000Z",
+   "firstSeenAt": "2026-12-20T00:27:49.546Z",
+   "categories": [
+    "politika"
    ],
    "image": "",
    "summary": "",
@@ -19949,25 +20844,6 @@
    "via": "rss"
   },
   {
-   "id": "4e8d4ff62bd89fc4",
-   "title": "Koaličná rada rozhodla, Fico prehovoril. Vláda chystá zásadnú zmenu, má však svoje podmienky - Domáce - Správy",
-   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPai0xczZHTkNtSG53c3pCZlVwZDBCSGs1WnNkdEluZTVjX2dqZ1dadzBtT0hxdHRHU25tejRUOWh1c2thQkxfLXk4TUZ0QzluT25JU1h5cDZyZzVIN29wbEp4S1BXVWc3N1lhRUVZbWxCVXozUlhjNDhSM1l2dmdNQUN0TFBsR2ZMN3k5WUQwSW0xUmJ2YW1vMTRkZDBIR01tN0RtVFVZMFJVcjhyOFpBR1hESHVzQndfWTZjOE5VMkRVcm11Y3kwNXlQWUdSbXVBVVlha19FR2p6SUg4dkRoNFBB?oc=5",
-   "isGoogleLink": true,
-   "source": {
-    "name": "Pravda",
-    "domain": "pravda.sk",
-    "url": "https://www.pravda.sk"
-   },
-   "publishedAt": "2026-12-18T11:23:46.000Z",
-   "firstSeenAt": "2026-12-18T14:40:26.492Z",
-   "categories": [
-    "politika"
-   ],
-   "image": "",
-   "summary": "",
-   "via": "googlenews"
-  },
-  {
    "id": "8a66c61729e585bd",
    "title": "Slovensko mieri k rekordnej produkcii mlieka. Extrémne sucho však môže spôsobiť jeho nedostatok",
    "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOdG5zY1RBdkxVclhqalNWSFBYVXI0UWY3ZE9uZ2FoZTBxYV9zWGY1WUpSSFVWSjRfNlczQlE4SVBJc3hBTzdoYmpHLU9PNDNDSWRhUUYwWTBvcXlxMlNQWTJtdG5QdTFMd3JfT094NzRoNTk5dGoxdkozRi1uN0o5a2QzdzNkWE1HdTY1TlIzWTQ5YVZDY0pmWmVtQWRwcm5hLVg2SWRDZGtOZlJUc25TTXVpdm90MXphWnJYWjV1STF2bG52eno1ZzV3bGlwTm85MUZVRVFB?oc=5",
@@ -20001,6 +20877,25 @@
    "firstSeenAt": "2026-12-18T14:40:23.000Z",
    "categories": [
     "sport"
+   ],
+   "image": "",
+   "summary": "",
+   "via": "googlenews"
+  },
+  {
+   "id": "4e8d4ff62bd89fc4",
+   "title": "Koaličná rada rozhodla, Fico prehovoril. Vláda chystá zásadnú zmenu, má však svoje podmienky - Domáce - Správy",
+   "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPai0xczZHTkNtSG53c3pCZlVwZDBCSGs1WnNkdEluZTVjX2dqZ1dadzBtT0hxdHRHU25tejRUOWh1c2thQkxfLXk4TUZ0QzluT25JU1h5cDZyZzVIN29wbEp4S1BXVWc3N1lhRUVZbWxCVXozUlhjNDhSM1l2dmdNQUN0TFBsR2ZMN3k5WUQwSW0xUmJ2YW1vMTRkZDBIR01tN0RtVFVZMFJVcjhyOFpBR1hESHVzQndfWTZjOE5VMkRVcm11Y3kwNXlQWUdSbXVBVVlha19FR2p6SUg4dkRoNFBB?oc=5",
+   "isGoogleLink": true,
+   "source": {
+    "name": "Pravda",
+    "domain": "pravda.sk",
+    "url": "https://www.pravda.sk"
+   },
+   "publishedAt": "2026-12-18T11:20:00.000Z",
+   "firstSeenAt": "2026-12-18T14:40:26.492Z",
+   "categories": [
+    "politika"
    ],
    "image": "",
    "summary": "",
@@ -22156,25 +23051,6 @@
    "via": "googlenews"
   },
   {
-   "id": "a9bcfb4d13a377ad",
-   "title": "Ústavný súd dvíha varovný prst, parlament ho však nepočúva. Bujňák vysvetlil aj to, prečo Žilinku nemožno len tak odvolať - Domáce - Správy",
-   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPYkphR1FCeEJGc1VydGxIVWxlY1VDR3RSTUNYV2ZZaVFucm90U0gwb0xLNW5mTG1DMEVYR2dPTUtoWTdtalBTZ00zbFI4a0cxUmtpeWZubVFRMGMyVkpZSVBMdkpoVWdvcTVka3dzWnRJQXk0YzhZenNOdlJmSm9fS0Noc293NGxhNkVTbkltYTNKV0V4amJ4VHhuVjBKSUFKd05FTW1tOW1sXzZkelhkU2w5U0hRU2ZtSWRGR0xwa2h6WmhuU3hiQTBmX092ZUlZcktHdTdhWEw5QWQ5RjNlTGFoZmN0aGdOR0FGMWZrX1VYcEk1amZFNFh5OTJXQQ?oc=5",
-   "isGoogleLink": true,
-   "source": {
-    "name": "Pravda",
-    "domain": "pravda.sk",
-    "url": "https://www.pravda.sk"
-   },
-   "publishedAt": "2026-12-18T09:21:25.000Z",
-   "firstSeenAt": "2026-12-18T14:40:25.255Z",
-   "categories": [
-    "politika"
-   ],
-   "image": "",
-   "summary": "",
-   "via": "googlenews"
-  },
-  {
    "id": "0c9c794a7d42068b",
    "title": "Zo zámoria idú skvelé správy. Sýkora sa vráti výrazne skôr, hrať by mohol už cez víkend",
    "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZThqZFUwZmtUZHlHbFM2bnpLejZ1UlRUbllidi0tTEV5cGt5Wm45eXdSTXVWOTZuOFJLcGxWN1V5b0tCbFl5Tzg5VmFuZ3V4SXIwb29PYTktSzltaU1XbEM0OVh4WGpVanZPWG45bHhCR20zM193dURyMVFtTGp3MEpfNGVCOWtOZ2d5Qm5YZmtJTXZUQWh0Mk84SkNoUl9YV3I2VVRwUjVWcDFoY0ZEbmxRcFFWaE14dXJFMEExSG81enZPZUFocTJUaV8xQXlHbTZ3TQ?oc=5",
@@ -22325,6 +23201,25 @@
    "image": "https://mediamanager.ws/images/1000x0/pages/s/sportnet.sme.sk/2026/10/865970434-1757477933048501-5444045769776356750-n.jpg",
    "summary": "Klub sa do jarnej fázy európskej súťaže prebojoval prvýkrát v histórii.",
    "via": "rss"
+  },
+  {
+   "id": "a9bcfb4d13a377ad",
+   "title": "Ústavný súd dvíha varovný prst, parlament ho však nepočúva. Bujňák vysvetlil aj to, prečo Žilinku nemožno len tak odvolať - Domáce - Správy",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPYkphR1FCeEJGc1VydGxIVWxlY1VDR3RSTUNYV2ZZaVFucm90U0gwb0xLNW5mTG1DMEVYR2dPTUtoWTdtalBTZ00zbFI4a0cxUmtpeWZubVFRMGMyVkpZSVBMdkpoVWdvcTVka3dzWnRJQXk0YzhZenNOdlJmSm9fS0Noc293NGxhNkVTbkltYTNKV0V4amJ4VHhuVjBKSUFKd05FTW1tOW1sXzZkelhkU2w5U0hRU2ZtSWRGR0xwa2h6WmhuU3hiQTBmX092ZUlZcktHdTdhWEw5QWQ5RjNlTGFoZmN0aGdOR0FGMWZrX1VYcEk1amZFNFh5OTJXQQ?oc=5",
+   "isGoogleLink": true,
+   "source": {
+    "name": "Pravda",
+    "domain": "pravda.sk",
+    "url": "https://www.pravda.sk"
+   },
+   "publishedAt": "2026-12-18T09:15:00.000Z",
+   "firstSeenAt": "2026-12-18T14:40:25.255Z",
+   "categories": [
+    "politika"
+   ],
+   "image": "",
+   "summary": "",
+   "via": "googlenews"
   },
   {
    "id": "7bae7e3a03882cec",
@@ -22787,25 +23682,6 @@
    "via": "googlenews"
   },
   {
-   "id": "6c41a885176bfe81",
-   "title": "Čo to predviedol? Slovák šokoval Ameriku, jeho gól obletel hokejový svet. Tréner ostal v úžase",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOU185UmtNZFRSRU1yS2kzOXBFNXc1MzY4dUp0LVFlY0pVd19kZWM3MFFveUJiTldNTmZZU19LdU9XQ0Q0NkNFMVZmbDNFSm5WeXlrS3VGeUJQemVacXN6RlJlMG1oWUFOZkx2YWlFVWllaF9zRkxpUmkwdTRyai1nYlRqTGYyZnZjQ1hWRWVXMzZGQTVTYjJ5S0UxbVQ0bFJvOE9ueno3WFNsUUtoNkRjT2Fyc1NKSTZjQU9uV2FNM1AtMjZtZHhMMHBiR1FfRnpXX3RJbmNrUU50XzMyWlhLM0JVYmo3UXJXejUzT3hB?oc=5",
-   "isGoogleLink": true,
-   "source": {
-    "name": "Pravda",
-    "domain": "pravda.sk",
-    "url": "https://www.pravda.sk"
-   },
-   "publishedAt": "2026-12-18T08:49:36.000Z",
-   "firstSeenAt": "2026-12-18T14:40:23.001Z",
-   "categories": [
-    "sport"
-   ],
-   "image": "",
-   "summary": "",
-   "via": "googlenews"
-  },
-  {
    "id": "89eacc4584030eff",
    "title": "8 funkcií a takmer 100 hodín práce týždenne? Pozoruhodný prípad šéfa nemocnice",
    "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZTFscDdtZVE5bmtNTVgyLXB2eUxFYkhWV09CZUlDVVdyWnByWEtiZ1NZZnk2eW4wY1VlckNSZXZtX0dObHhXazM5TG15SUhzN2g1cDdweXBZTmFLWWVDcnlCYlZPYTlQaHIwU184YXBkeHFDXzZmV3VYY1NpNmtNejNoN2oyOUVlZjlrYW9FVVY1NXFuQ1o0?oc=5",
@@ -22899,6 +23775,25 @@
    "image": "https://mediamanager.ws/images/1000x0/pages/s/sportnet.sme.sk/2025/12/saudi-italy-soccer-super-cup932681.jpg",
    "summary": "Novinár mu po vypadnutí v Talianskom pohári udelil známku 4,5 z desiatich.",
    "via": "rss"
+  },
+  {
+   "id": "6c41a885176bfe81",
+   "title": "Čo to predviedol? Slovák šokoval Ameriku, jeho gól obletel hokejový svet. Tréner ostal v úžase",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOU185UmtNZFRSRU1yS2kzOXBFNXc1MzY4dUp0LVFlY0pVd19kZWM3MFFveUJiTldNTmZZU19LdU9XQ0Q0NkNFMVZmbDNFSm5WeXlrS3VGeUJQemVacXN6RlJlMG1oWUFOZkx2YWlFVWllaF9zRkxpUmkwdTRyai1nYlRqTGYyZnZjQ1hWRWVXMzZGQTVTYjJ5S0UxbVQ0bFJvOE9ueno3WFNsUUtoNkRjT2Fyc1NKSTZjQU9uV2FNM1AtMjZtZHhMMHBiR1FfRnpXX3RJbmNrUU50XzMyWlhLM0JVYmo3UXJXejUzT3hB?oc=5",
+   "isGoogleLink": true,
+   "source": {
+    "name": "Pravda",
+    "domain": "pravda.sk",
+    "url": "https://www.pravda.sk"
+   },
+   "publishedAt": "2026-12-18T08:34:45.000Z",
+   "firstSeenAt": "2026-12-18T14:40:23.001Z",
+   "categories": [
+    "sport"
+   ],
+   "image": "",
+   "summary": "",
+   "via": "googlenews"
   },
   {
    "id": "8fda60c59080aad5",
@@ -24611,6 +25506,25 @@
    "via": "rss"
   },
   {
+   "id": "2faf1a997c041e1c",
+   "title": "V mladučkom veku sa zapísal do histórie ligy. Veľký talent hovorí o odvážnom cieli (rozhovor)",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPRl82Y2dlMEZqNFBkRG5rSG5PV2ZKYkV1ektaWkR4Y0ZLSEs0Mzc3ZjYyejhOcjFNUFViNEpoVWxKMlNKUi03QTNsNENfQXFMeW9rdjhfbFpTWl9rbXZIb0QyZ3JEY01CeW02R2pIcUZ2UkxXLTZ6amhqLXhyaG15QnhXTE9NQWVQR2VJb2tzNXhEc1VvcjRoMDhSbHFmdWdGZ3g4eG4yblJHNHJ6Q0tYYnBJZjY4STJHMnc5Z1ppdUpyVWhpQmpwcA?oc=5",
+   "isGoogleLink": true,
+   "source": {
+    "name": "tnlive.sk",
+    "domain": "tnlive.sk",
+    "url": "https://tnlive.sk"
+   },
+   "publishedAt": "2026-12-18T06:46:55.000Z",
+   "firstSeenAt": "2026-12-20T00:27:48.279Z",
+   "categories": [
+    "sport"
+   ],
+   "image": "",
+   "summary": "",
+   "via": "googlenews"
+  },
+  {
    "id": "1b2045d223556618",
    "title": "Dylan Larkin prehovoril o prostredí v Montreale. Jedna vec ho mimoriadne prekvapila",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQk5hWm41Q1RMZk16dktLaWhTNXZON211QXVwd3FRNzNtenRvMTBRblQ4WjhvV3lIUlg3WUlpY1ZoX01vRkV1WXJoV05vM1VZWk9TZTdEdU5KdG82elh3a1c4U2N6eUJqRmNwVmRZa080LVB3Zi1TeHVnNzFCMUpMTDdEUlVNVVljMy1ZTV9seC1qWDBXQ2hMVFlSZ1lldFpLd0dIZTBiLXFnWVNOM2htODhBQUtUSDN3TXc?oc=5",
@@ -25666,7 +26580,7 @@
     "domain": "pravda.sk",
     "url": "https://www.pravda.sk"
    },
-   "publishedAt": "2026-12-18T04:30:42.000Z",
+   "publishedAt": "2026-12-18T04:30:00.000Z",
    "firstSeenAt": "2026-12-18T07:46:56.650Z",
    "categories": [
     "sport"
@@ -40054,6 +40968,25 @@
    "firstSeenAt": "2026-12-18T23:00:20.220Z",
    "categories": [
     "marketing"
+   ],
+   "image": "",
+   "summary": "",
+   "via": "googlenews"
+  },
+  {
+   "id": "a1c4626c01ae4c41",
+   "title": "Exchange rates",
+   "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5fU3BEaFBRYjY0NV93OGUydGJBZy1YWElNdjBqRktjanNVYzROeFJQeVZIVTlZUnhQMGlkQTRLcGcxSXVaalhhU2ZnRGJjemlPcHNKSTBDSQ?oc=5",
+   "isGoogleLink": true,
+   "source": {
+    "name": "Národná banka Slovenska",
+    "domain": "nbs.sk",
+    "url": "https://nbs.sk"
+   },
+   "publishedAt": "2026-12-17T08:00:00.000Z",
+   "firstSeenAt": "2026-12-20T00:27:46.308Z",
+   "categories": [
+    "ekonomika"
    ],
    "image": "",
    "summary": "",
@@ -57651,6 +58584,25 @@
    },
    "publishedAt": "2026-12-16T06:00:00.000Z",
    "firstSeenAt": "2026-12-16T07:51:50.667Z",
+   "categories": [
+    "ryba"
+   ],
+   "image": "",
+   "summary": "",
+   "via": "googlenews"
+  },
+  {
+   "id": "87919dc47deb3041",
+   "title": "Lacnejšia elektrina aj bez vlastnej fotovoltiky? Dá sa to!",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaDNQckRBUjBrb081cDREOHpfYUx6UEotZ1NhRFhrbUVtT1R5TzRGUVI2UU85dEtzZGF5T0tFNldYeWVEWXpteUpwWnh0bUNad1hhekg4dk5adEtwN192WXJrQi0zQUQ5bENheGozUEdoNE1KZkdmQWZ1OGVZXzB0MjdSS0tEMmU1aERSelpweVNQVFZGM0pF?oc=5",
+   "isGoogleLink": true,
+   "source": {
+    "name": "Nový Čas",
+    "domain": "cas.sk",
+    "url": "https://www.cas.sk"
+   },
+   "publishedAt": "2026-12-16T06:00:00.000Z",
+   "firstSeenAt": "2026-12-20T00:27:53.146Z",
    "categories": [
     "ryba"
    ],
@@ -95367,6 +96319,25 @@
    "via": "googlenews"
   },
   {
+   "id": "a7521a70b4a8704a",
+   "title": "Umelá inteligencia je ďaleko pred ľuďmi. Až na zarábanie peňazí",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxON3pFUm9rWVJuVlk3WDIxN3h1RS00eHBVY1hIX0xQZEVCZ1hQaFRocGVyTjlnbHBBLUFTMHFGLUZSaEFvMlVnNXdRMnF3YXVJUDFYQWZoZkpmXzBRMlRTUE1SVXhOcFh5eFVPbWgtLXJDS1p2dE01UjVOaTl3akk2T0dGTVR0NWdEUGRqN0ExbnM1SkMzMWc2bQ?oc=5",
+   "isGoogleLink": true,
+   "source": {
+    "name": "SME.sk",
+    "domain": "sme.sk",
+    "url": "https://www.sme.sk"
+   },
+   "publishedAt": "2026-12-13T09:27:49.000Z",
+   "firstSeenAt": "2026-12-20T00:27:45.122Z",
+   "categories": [
+    "ekonomika"
+   ],
+   "image": "",
+   "summary": "",
+   "via": "googlenews"
+  },
+  {
    "id": "066325a56a592f45",
    "title": "Inšpektori zistili nedostatky v októbri pri 196 kontrolách potravín",
    "url": "https://www.sme.sk/domov/c/inspektori-zistili-nedostatky-sa-v-oktobri-pri-196-kontrolach-potravin",
@@ -113234,977 +114205,6 @@
    "firstSeenAt": "2026-12-12T08:35:17.061Z",
    "categories": [
     "ryba"
-   ],
-   "image": "",
-   "summary": "",
-   "via": "googlenews"
-  },
-  {
-   "id": "7a3e55504eeb12c3",
-   "title": "Ford Ranger (fotografie)",
-   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9LUndJYzd0NlU3cjJ4UHcxMFh3WU00c0ducGRLTzg1RUVLdFhOdU8yMDVYOHFiT3hGY1RjSkRPQ090SERZaE5wMF9VblV1UXRoQVlGZmx5OXhTUzZSMDlDSg?oc=5",
-   "isGoogleLink": true,
-   "source": {
-    "name": "SITA.sk",
-    "domain": "sita.sk",
-    "url": "https://sita.sk"
-   },
-   "publishedAt": "2026-12-11T16:22:23.000Z",
-   "firstSeenAt": "2026-12-14T23:08:04.850Z",
-   "categories": [
-    "ekonomika"
-   ],
-   "image": "",
-   "summary": "",
-   "via": "googlenews"
-  },
-  {
-   "id": "33a561eb62143720",
-   "title": "Tréner Sloveniek to po troch rokoch zabalil. Rozhodlo viacero faktorov, vysvetľuje",
-   "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPbXNFUG96TkdpXzA5SVNuR0RWRVVIN090QmJqcV95UDdBU1VHTUFxS3A2Tm10ZnJCcXF2V0pWbGZRSVRUTGktVThrMlZOc2JCT19ZSjhHdUdqYVl5MzhIQUxMa2NZWEtfck84UGJpeEM3clo2X184SVpNc3RCY3RRclVSMnhacEdKTXNndHlYOWw3WkpVbjBKX1BMdzZwaGZMdUVyTjJB?oc=5",
-   "isGoogleLink": true,
-   "source": {
-    "name": "www.denniksport.sk",
-    "domain": "denniksport.sk",
-    "url": "https://www.denniksport.sk"
-   },
-   "publishedAt": "2026-12-11T16:22:22.000Z",
-   "firstSeenAt": "2026-12-11T16:52:58.298Z",
-   "categories": [
-    "sport"
-   ],
-   "image": "",
-   "summary": "",
-   "via": "googlenews"
-  },
-  {
-   "id": "47324d8427c53a7c",
-   "title": "Pospíšil o svojom prvom góle v oslabení",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB6Mm1NTUphRnZaVTI3VFVFNnFLV0IzaGhiOWJuWGtnSFBzOEhWTUxpalJ6bGRwUkFQaVh4emc2OHBNTUwxeW9Xa1RIdUR6OU9fNFMxekpRUHJRaVZnZ0F0Yzc3V0lIQ3ZrN0VEX0JzTzBrZmhCV1l0OUE1dm0?oc=5",
-   "isGoogleLink": true,
-   "source": {
-    "name": "tnlive.sk",
-    "domain": "tnlive.sk",
-    "url": "https://tnlive.sk"
-   },
-   "publishedAt": "2026-12-11T16:21:18.000Z",
-   "firstSeenAt": "2026-12-12T08:35:14.127Z",
-   "categories": [
-    "politika"
-   ],
-   "image": "",
-   "summary": "",
-   "via": "googlenews"
-  },
-  {
-   "id": "4c44d98b7e0a75f7",
-   "title": "Tri prehry, posledné miesto a zmena na lavičke. Slovenskú reprezentáciu čaká nový začiatok",
-   "url": "https://sportnet.sme.sk/spravy/basketbal-zeny-pospisil-koniec-trener-reprezentancia-zeny-slovensko-2026/",
-   "isGoogleLink": false,
-   "source": {
-    "name": "SME Šport",
-    "domain": "sportnet.sme.sk",
-    "url": "https://sportnet.sme.sk"
-   },
-   "publishedAt": "2026-12-11T16:19:34.000Z",
-   "firstSeenAt": "2026-12-11T16:52:54.405Z",
-   "categories": [
-    "sport"
-   ],
-   "image": "https://mediamanager.ws/images/1000x0/pages/s/sportnet.sme.sk/2026/11/20260911-basketbal-zeny-kvalifikacia-01256651.jpg",
-   "summary": "Pôsobil vo funkcii reprezentačného trénera Slovenska od októbra 2023.",
-   "via": "rss"
-  },
-  {
-   "id": "3c808e5dded9d71b",
-   "title": "Cez falošné prieskumy si na vás zoberú úver. Tatra banka varuje pred novou vlnou podvodov na sociálnych sieťach",
-   "url": "https://dennikn.sk/5905464/cez-falosne-prieskumy-si-na-vas-zoberu-uver-tatra-banka-varuje-pred-novou-vlnou-podvodov-na-socialnych-sietach/",
-   "isGoogleLink": false,
-   "source": {
-    "name": "Denník N",
-    "domain": "dennikn.sk",
-    "url": "https://dennikn.sk"
-   },
-   "publishedAt": "2026-12-11T16:18:26.000Z",
-   "firstSeenAt": "2026-12-11T16:52:54.243Z",
-   "categories": [
-    "ekonomika",
-    "politika"
-   ],
-   "image": "https://img.dennikn.sk/wp-static/2026/07/urnbinarydpacom20090101251016935896227FILED166233.jpg?w=450&h=300&fit=crop&fm=jpg&q=85&s=73e1fe37074bd528184d3e3e58e09429",
-   "summary": "Na internete sa šíri nový typ digitálneho podvodu, ktorý zneužíva dôveru používateľov sociálnych sietí. Útočníci pod zámienkou finančných odmien za účasť na prieskumoch získavajú biometrické a osobné údaje obetí. Môžu…",
-   "via": "rss"
-  },
-  {
-   "id": "5f04beb412330596",
-   "title": "Pospišil skončil ako tréner basketbalistiek Slovenska",
-   "url": "https://www.teraz.sk/sport/pospisil-skoncil-ako-trener-basketbal/1014832-clanok.html",
-   "isGoogleLink": false,
-   "source": {
-    "name": "TERAZ.sk",
-    "domain": "teraz.sk",
-    "url": "https://teraz.sk"
-   },
-   "publishedAt": "2026-12-11T16:17:00.000Z",
-   "firstSeenAt": "2026-12-11T16:52:53.011Z",
-   "categories": [
-    "sport"
-   ],
-   "image": "",
-   "summary": "Pospišil pôsobil vo funkcii reprezentačného trénera Slovenska od októbra 2023.",
-   "via": "rss"
-  },
-  {
-   "id": "60c33f49d92460ac",
-   "title": "Tieto adaptéry umožňujú osadiť 32-palcové koleso do 29-palcovej vidlice RockShox SID",
-   "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTy1sOXRBbUxmTVpId0tYYkI0U2VhdERvOTlZRm1HY2swblNzS3hpQkY5b05MWWd0X3QtRjZnTkxTX25maHVDOERyX1I4UTlqRXlud3hPYU9yMDJvNUhzQkYzTFFSeUVaS19ZQnRLblA4RktsRDFXYjlLcVB3dDdkYTVPV1FSdU16bm9oWGhTS2pXekF5eHd4d0Jnc09IVzVsUXRpZlA4X3U0QjdSVVZTcXY0Zw?oc=5",
-   "isGoogleLink": true,
-   "source": {
-    "name": "Biker.sk",
-    "domain": "biker.sk",
-    "url": "https://www.biker.sk"
-   },
-   "publishedAt": "2026-12-11T16:16:22.000Z",
-   "firstSeenAt": "2026-12-12T08:35:07.122Z",
-   "categories": [
-    "marketing"
-   ],
-   "image": "",
-   "summary": "",
-   "via": "googlenews"
-  },
-  {
-   "id": "f73bc8eba7f95479",
-   "title": "Otravným marketingovým hovorom sa úplne vyhnúť nedá. Štátny register však ponúka ochranu",
-   "url": "https://dennikn.sk/5905594/otravnym-marketingovym-hovorom-sa-uplne-vyhnut-neda-statny-register-pritom-ponuka-ochranu/",
-   "isGoogleLink": false,
-   "source": {
-    "name": "Denník N",
-    "domain": "dennikn.sk",
-    "url": "https://dennikn.sk"
-   },
-   "publishedAt": "2026-12-11T16:15:39.000Z",
-   "firstSeenAt": "2026-12-11T16:52:54.243Z",
-   "categories": [
-    "ekonomika",
-    "politika"
-   ],
-   "image": "https://img.dennikn.sk/wp-static/2026/10/mobil.png?w=450&h=300&fit=crop&fm=jpg&q=85&s=4e6ae4aed1ea250ff58b4be80d6e333e",
-   "summary": "Telefonátov s ponukou výhodnejšieho paušálu, poistky či energií je pred koncom roka viac než obyčajne. Upozorňuje na to štátny Úrad pre reguláciu elektronických komunikácií a poštových služieb, hoci presné údaje o počte…",
-   "via": "rss"
-  },
-  {
-   "id": "fb222034e1c276ff",
-   "title": "Martin Pospíšil skončil. Zväz jeho náhradu zatiaľ neoznámil",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOLWdEay1RdS1PVFlMYlBHN29aUE0zLUU1MXg5bTNuOFB4X2tKV0QtendycHl3RktZVGlHVWVILUwtSXJ2NHlXR2YyTEkyaDNuS3ZjME9waVotVEhwTWtEZk9BY3NidDFWMUVFdTZtcjBhWkhrRmJEbUZIZ2V1QjgxZFdBbldwMTE5WVBUUWkyM24zOS1nMmhZYWFQVE5SVFZQeUtTVUpqakZPNHNSS3gwNy1yRmdBMmJ6SzJN?oc=5",
-   "isGoogleLink": true,
-   "source": {
-    "name": "Šport.sk",
-    "domain": "sport.aktuality.sk",
-    "url": "https://sport.aktuality.sk"
-   },
-   "publishedAt": "2026-12-11T16:15:24.000Z",
-   "firstSeenAt": "2026-12-11T16:52:58.297Z",
-   "categories": [
-    "sport"
-   ],
-   "image": "",
-   "summary": "",
-   "via": "googlenews"
-  },
-  {
-   "id": "b6f13f2cb8ba952f",
-   "title": "Aby kapor nepokazil Vianoce",
-   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5Wa2cyRWVFZ2I3czdNbVk3Wnpaa3MyOEg1Ui05TVFsTzBZVHlVT0hmMFk3UEtuaVhBR3lLdXZ1N1NXYW1BcGtEN192QWdtclIxaTcxa3B0d2JYaXMwYTNCcFBKOERZWWRRR0Jj?oc=5",
-   "isGoogleLink": true,
-   "source": {
-    "name": "tnlive.sk",
-    "domain": "tnlive.sk",
-    "url": "https://tnlive.sk"
-   },
-   "publishedAt": "2026-12-11T16:12:00.000Z",
-   "firstSeenAt": "2026-12-13T00:52:53.404Z",
-   "categories": [
-    "ryba"
-   ],
-   "image": "",
-   "summary": "",
-   "via": "googlenews"
-  },
-  {
-   "id": "87e20afd6d7b560b",
-   "title": "Hádzanárky Švédska zdolali v II. skupine hlavnej fázy Chorvátsko",
-   "url": "https://www.teraz.sk/sport/hadzanarky-svedska-zdolali-v-ii-sku/1014833-clanok.html",
-   "isGoogleLink": false,
-   "source": {
-    "name": "TERAZ.sk",
-    "domain": "teraz.sk",
-    "url": "https://teraz.sk"
-   },
-   "publishedAt": "2026-12-11T16:12:00.000Z",
-   "firstSeenAt": "2026-12-11T16:52:53.011Z",
-   "categories": [
-    "sport"
-   ],
-   "image": "",
-   "summary": "Chorvátsko – Švédsko 18:24 (9:11).",
-   "via": "rss"
-  },
-  {
-   "id": "825910067321ea11",
-   "title": "Brusel sa zhodol na 22. balíku sankcií proti Rusku. Definitívne rozhodnutie príde už v pondelok",
-   "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNODlrRXJIR0tnUGFiZTVNSEgwV2ZzMG5MMmIybjRUbVhJM1d5TFZrZXdXWVA5LWl0NmYzMDJLTlY2RW5aUmxWVHFMYXI0SGRJODRuWFloT3RYbFJfaUFhbVN0ZUxOUzNIdFBSa21ZbVVoUnh5czh6Qm5ZMTBNaVA3bk1KRnJGeHA1b0lfS1lkeHMzcXdxOVFqY1pydjdsUHh6bUFic3g2RzhTOG0yQWdlcGlzY3JDYjA3YmR0am41RDI4YllVTmdfTVNHTEZoOXhhM3FWRmh3?oc=5",
-   "isGoogleLink": true,
-   "source": {
-    "name": "TA3",
-    "domain": "ta3.com",
-    "url": "https://www.ta3.com"
-   },
-   "publishedAt": "2026-12-11T16:12:00.000Z",
-   "firstSeenAt": "2026-12-12T08:35:14.126Z",
-   "categories": [
-    "politika"
-   ],
-   "image": "",
-   "summary": "",
-   "via": "googlenews"
-  },
-  {
-   "id": "c28af775fe7dbd30",
-   "title": "Slováci mu neplatili, bol v práve, keď odišiel, píšu Rusi o Merkleym. Trenčín vraj chce teraz odstupné",
-   "url": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOU2FKNUxGdUZaUFhWOTE5cmNuUHJRZEwyVkZ3a2dGQXZMYjVhbHRCa3hIRExtdHFhQ25UM2RJT1V6aXYwWW1uR3gxZjhHVURSNk04VWUxejN1amx4QnVRSTFHVHVXTDM3cTQ1NElNRGItUlZTNDlLcmZuSTlYVlJfbTdaMUtKMkxjb3lVOFJ0NHI4TDdPU2Rra25LdTNsd3hWcDB0a2RxdnFLX0J0Y2pvWUNfNXZVV0ZVRjZ2cFhvWVVVRjgwMDZPR2U1VUJVbW1SZ2hHaW1YT0JCd000cUhJZ2k1MGNMWERoNk9ZVS11elNrdXRFZjR3?oc=5",
-   "isGoogleLink": true,
-   "source": {
-    "name": "Pravda",
-    "domain": "pravda.sk",
-    "url": "https://www.pravda.sk"
-   },
-   "publishedAt": "2026-12-11T16:11:13.000Z",
-   "firstSeenAt": "2026-12-12T08:35:11.192Z",
-   "categories": [
-    "sport"
-   ],
-   "image": "",
-   "summary": "",
-   "via": "googlenews"
-  },
-  {
-   "id": "20b7a5149c0e974b",
-   "title": "Nová izraelská vláda premiéra Eisenkota obnoví administratívnu väzbu pre násilných osadníkov",
-   "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSjlMeVkxejI5SzY4UnU2RW1XV1h4VmRRbnVIeHAxYXZ6aWM1MTZZc3Y5VzR4b1IzRS1xTUVneTNkaFQ5Sjhzb3RJdEd0WEF5dDBfRlBIMmVEbGctazVwTm5lZWRYSTdGangybVVxYlIyaEljYnI4eXB3V1dTeHFOQVotWFhkTURGZW8waTlCNlpJZWJUMHQ2a0xjWU1ZSmNKZGNUbHRSdWJYcS1KRWc?oc=5",
-   "isGoogleLink": true,
-   "source": {
-    "name": "SITA.sk",
-    "domain": "sita.sk",
-    "url": "https://sita.sk"
-   },
-   "publishedAt": "2026-12-11T16:10:59.000Z",
-   "firstSeenAt": "2026-12-12T08:35:14.810Z",
-   "categories": [
-    "politika"
-   ],
-   "image": "",
-   "summary": "",
-   "via": "googlenews"
-  },
-  {
-   "id": "dcfb00b5d8d6a5e8",
-   "title": "Osobnosť roka je Dario Amodei",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOdE1ySTRSenJ4bWxJSkh5NjJLRE55V2hSTWVDcV9ObkxTTGlzSm12bHVYVGNlV0RMdnp2aHNOY0FWbmdubzgwcTZpNkJSNk0yZENiTWVaRVpnT2J2X2loUWpxdnNUejFpbEJYNXoxTmRNalhuNEZCYzNVNjNpODlkR0JheEhZay04Zmlaa2hUNmMwOWdUSjVkWFUzcFM3NXZkSlRJ?oc=5",
-   "isGoogleLink": true,
-   "source": {
-    "name": "TV Markíza",
-    "domain": "markiza.sk",
-    "url": "https://www.markiza.sk"
-   },
-   "publishedAt": "2026-12-11T16:10:00.000Z",
-   "firstSeenAt": "2026-12-13T00:52:53.405Z",
-   "categories": [
-    "ryba"
-   ],
-   "image": "",
-   "summary": "",
-   "via": "googlenews"
-  },
-  {
-   "id": "4747061f6103893f",
-   "title": "VIDEO: Neuveriteľný príbeh z Nového Mesta. Desaťroční školáci sa zahrali na detektívov, polícia odhalila zlodejovu minulosť",
-   "url": "https://www.pravda.sk/spravy/domace/clanok/2096441-mali-hrdinovia-z-noveho-mesta-nad-vahom-dvaja-desatrocni-chlapci-pomohli-odhalit-kradez",
-   "isGoogleLink": false,
-   "source": {
-    "name": "Pravda",
-    "domain": "pravda.sk",
-    "url": "https://pravda.sk"
-   },
-   "publishedAt": "2026-12-11T16:08:07.000Z",
-   "firstSeenAt": "2026-12-11T16:52:53.680Z",
-   "categories": [
-    "politika"
-   ],
-   "image": "https://prvd.sk/cdn/2022/11/15/4x3-medium/puta-policia.jpg?v=8zE",
-   "summary": "Všímavosť, odvahu a duchaprítomnosť preukázali dvaja desaťroční chlapci z Nového Mesta nad Váhom. Keď sa stali svedkami krádeže elektrickej kolobežky z areálu základnej školy, nezostali ľahostajní. Vďaka ich pohotovej…",
-   "via": "rss"
-  },
-  {
-   "id": "0b891e9c95ddf949",
-   "title": "Lotyšsko dvakrát zmazalo náskok Česka. Favorit duelu nakoniec postúpil do semifinále",
-   "url": "https://sportnet.sme.sk/spravy/play-off-o-umiestnenie-vysledky-dnes-piatok-11-december-ms-vo-florbale-2026/",
-   "isGoogleLink": false,
-   "source": {
-    "name": "SME Šport",
-    "domain": "sportnet.sme.sk",
-    "url": "https://sportnet.sme.sk"
-   },
-   "publishedAt": "2026-12-11T16:05:58.000Z",
-   "firstSeenAt": "2026-12-11T16:52:54.405Z",
-   "categories": [
-    "sport"
-   ],
-   "image": "https://mediamanager.ws/images/1000x0/pages/s/sportnet.sme.sk/2026/12/55702721318-d0084d2d05-o.jpg",
-   "summary": "V sobotu vyzvú v Tampere o finále domácich Fínov.",
-   "via": "rss"
-  },
-  {
-   "id": "96ef70793213f2c0",
-   "title": "Medzimesačný rast talianskej priemyselnej výroby prekonal očakávania",
-   "url": "https://www.teraz.sk/ekonomika/medzimesacny-rast-talianskej-priemysel/1014827-clanok.html",
-   "isGoogleLink": false,
-   "source": {
-    "name": "TERAZ.sk",
-    "domain": "teraz.sk",
-    "url": "https://teraz.sk"
-   },
-   "publishedAt": "2026-12-11T16:02:00.000Z",
-   "firstSeenAt": "2026-12-11T16:52:50.389Z",
-   "categories": [
-    "ekonomika"
-   ],
-   "image": "",
-   "summary": "V medziročnom porovnaní priemyselná výroba Talianska v októbri vzrástla o 1,2 % vďaka zvýšeniu produkcie sektora energetiky (3,2 %) a výroby investičných tovarov (2,6 %).",
-   "via": "rss"
-  },
-  {
-   "id": "a6ef5dc0fb9f3904",
-   "title": "Blanár chce od Bruselu zmenu prístupu: Toto Slovensko odmieta",
-   "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBEeEZPcVJSQzhqZlBVRmltWXl2MnR6TVRWMVV2a2R1UXRoY0VQZ2pSNGw2ZE53MENMOUhONEdGdkNUdm0tSVBOYmJMT29ENlYwVEtldnMwU3VyNTFhM3hQakM3bnI4b2JFVFZoeGJ0b05hTnc3aWxaSC1n?oc=5",
-   "isGoogleLink": true,
-   "source": {
-    "name": "eReport.sk",
-    "domain": "ereport.sk",
-    "url": "https://ereport.sk"
-   },
-   "publishedAt": "2026-12-11T16:01:29.000Z",
-   "firstSeenAt": "2026-12-11T16:52:52.855Z",
-   "categories": [
-    "marketing"
-   ],
-   "image": "",
-   "summary": "",
-   "via": "googlenews"
-  },
-  {
-   "id": "96809a79c99ec06c",
-   "title": "Spor Fica a Žilinku neutícha: Premiér opäť vyzýva šéfa prokuratúry na odstúpenie „pre kvalitu právneho štátu na Slovensku“",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNSDVfZzlTdW5ReHV3OGVDS003YzYwVFR4eTFZY3dNZk1CbnlfY2tFdEVJWUZNZVQ1V01jWnBHd0pBdFVOMkZKMWVSQVI0UXpkUEhpb19DZE9PekRnN1dWTWhHNmNySncxRzJLZm5aSzd0QVI2bWJVZzFMTTVNQWYwZF92MWxicVVkbVdDbHk4eE04M2hLZ1JPaW9HMVZpNnVWN2JnQ1AtSl8xQ3ZGb0VqVmVtS1NRWEZkRlNGT3FrdzZIYjB1N2VETEpHajZpUjZKbnRBaA?oc=5",
-   "isGoogleLink": true,
-   "source": {
-    "name": "kanal1.sk",
-    "domain": "kanal1.sk",
-    "url": "https://kanal1.sk"
-   },
-   "publishedAt": "2026-12-11T16:00:51.000Z",
-   "firstSeenAt": "2026-12-11T16:53:02.320Z",
-   "categories": [
-    "politika"
-   ],
-   "image": "",
-   "summary": "",
-   "via": "googlenews"
-  },
-  {
-   "id": "896b9a1bf6a571ba",
-   "title": "Tragický nález pri obľúbenej rekreačnej oblasti: Vyslali políciu, našli mŕtve telo. Prvé info z miesta",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNLTZMbHhKZXJQbWFwRDNRdmZtdElXRFZXS0NXM0ZTWmZUWGl6d1drdEhfVUdyZWUzQmt5RWs2cTRibVN2TkhsdGE3M0pBU3JaUzZTbEZURHFzbjMwckhBMTdvZDE3V1B3MVpudWgyeWsxQkl2ZkdXd3ZQb3ZKY2NHX0R1NWlyeDkzQzNwVy01QlNtLVlSSEhtMVdobUJBV1ByY01STnphZnRaYm1jcVEtU2N3VE9VUDZrX2h5c2VMaWw3eXlp?oc=5",
-   "isGoogleLink": true,
-   "source": {
-    "name": "Regióny.sk",
-    "domain": "regiony.zoznam.sk",
-    "url": "https://regiony.zoznam.sk"
-   },
-   "publishedAt": "2026-12-11T16:00:21.000Z",
-   "firstSeenAt": "2026-12-12T08:35:13.455Z",
-   "categories": [
-    "politika"
-   ],
-   "image": "",
-   "summary": "",
-   "via": "googlenews"
-  },
-  {
-   "id": "c320e7626144f7eb",
-   "title": "Rodina sa s ňou nebaví: Mladá žena so stovkami tetovaní a rozpoleným jazykom nič neľutuje",
-   "url": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQak9FaF9yTUpEalYxNG14WDFwbzRjY2EwQWRlbGJubzl2VnNtdDNHQ1dzRGU0Unk5b3RhQU90d3FibzJnWkNEalJocm16aE5mMHpXYXlZdDRILWNBQlRObVBmcEw4ZXBTSzJFMUNOeWg0M0NGOHhPODkzdS1kYlM5MnZua1FHVGE1REdNZW1XSXcwMkQzSGYzcGJ0YktLV1FIUjRuTFdDLXhxRm9TUWNUbzNyM3JfcFlUZi1wN1ZvZG8wQWNZQ0xVN3k0TTZnLUpzRXRQYkhRdGJEMUgyWDFiNm0yaDgzNEVmRDVvUko0c3FySlNo?oc=5",
-   "isGoogleLink": true,
-   "source": {
-    "name": "BRAINEE.sk",
-    "domain": "brainee.hnonline.sk",
-    "url": "https://brainee.hnonline.sk"
-   },
-   "publishedAt": "2026-12-11T16:00:17.000Z",
-   "firstSeenAt": "2026-12-11T16:52:53.690Z",
-   "categories": [
-    "marketing"
-   ],
-   "image": "",
-   "summary": "",
-   "via": "googlenews"
-  },
-  {
-   "id": "5c38e62bfd13b5a8",
-   "title": "11. 12. 2026 | Prvé Televízne noviny",
-   "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPWVhGblZWRm5jVzVYNjlHYVI1bHl4Wno1TkNJaUNub29iUDFUZE05Y1dzcUV6MjU4OHZtZktzZThjVW9FMUJkWThaNFN0TjdSbC03QURPWjVETWlCNXdFTy1EUE5rMEZSRjQ1N1RZUXN3SnVmWnluVEp2TXdVLTZudExfRlA4Xy00NndMUA?oc=5",
-   "isGoogleLink": true,
-   "source": {
-    "name": "TV Markíza",
-    "domain": "markiza.sk",
-    "url": "https://www.markiza.sk"
-   },
-   "publishedAt": "2026-12-11T16:00:00.000Z",
-   "firstSeenAt": "2026-12-12T08:35:17.061Z",
-   "categories": [
-    "ryba"
-   ],
-   "image": "",
-   "summary": "",
-   "via": "googlenews"
-  },
-  {
-   "id": "48a8512d8020ad82",
-   "title": "Microsoft chce, aby Washington mohol zastaviť aj modely OpenAI",
-   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPVEhLR1U0OVhwT0ZOUkpfa2hLLVV4WmUzV1ZHOFBQbHV6OEk0Zmw4SEI3X2I1N1BQZjNlSmFLSVFSUHNGOS1xOUR0ZDduZTBMZkFJc3VLYUNlbGpBbmJYcWczbnJQOHBfTzRlUmRBbjlxZXdXaF8xR2tVR3VnbDB5aXM5MzczV3NPaG93czM4a3NWb2NuNHc?oc=5",
-   "isGoogleLink": true,
-   "source": {
-    "name": "Trend.sk",
-    "domain": "trend.sk",
-    "url": "https://www.trend.sk"
-   },
-   "publishedAt": "2026-12-11T16:00:00.000Z",
-   "firstSeenAt": "2026-12-13T14:08:14.506Z",
-   "categories": [
-    "ekonomika"
-   ],
-   "image": "",
-   "summary": "",
-   "via": "googlenews"
-  },
-  {
-   "id": "932df930540077bb",
-   "title": "Bratislavskí finančníci, ktorí zachránili modranskú majoliku, chcú v Poprade postaviť stovku bytov a apartmánov",
-   "url": "https://dennikn.sk/5905591/bratislavski-financnici-ktori-zachranili-modransku-majoliku-chcu-v-poprade-postavit-stovku-bytov-a-apartmanov/",
-   "isGoogleLink": false,
-   "source": {
-    "name": "Denník N",
-    "domain": "dennikn.sk",
-    "url": "https://dennikn.sk"
-   },
-   "publishedAt": "2026-12-11T15:57:26.000Z",
-   "firstSeenAt": "2026-12-11T16:52:54.243Z",
-   "categories": [
-    "ekonomika"
-   ],
-   "image": "https://img.dennikn.sk/wp-static/2026/12/byty-Poprad-majolika.png?w=450&h=300&fit=crop&fm=jpg&q=85&s=59c3398925f6137348614e6935627299",
-   "summary": "Bratislavská investičná skupina Orquesta Group síce podniká aj v energetike a vo finančných službách, no v posledných rokoch sa zameriava hlavne na reality. A to aj v podtatranskom regióne. Len začiatkom vlaňajška…",
-   "via": "rss"
-  },
-  {
-   "id": "9424ad5131335a45",
-   "title": "Využívanie služobných kariet na ministerstve životného prostredia preverí podľa Demokratov vládny audit",
-   "url": "https://www.sme.sk/domov/c/vyuzivanie-sluzobnych-kariet-na-ministerstve-zivotneho-prostredia-preveri-podla-demokratov-vladny-audit",
-   "isGoogleLink": false,
-   "source": {
-    "name": "SME Domov",
-    "domain": "sme.sk",
-    "url": "https://sme.sk"
-   },
-   "publishedAt": "2026-12-11T15:57:11.000Z",
-   "firstSeenAt": "2026-12-11T16:52:57.509Z",
-   "categories": [
-    "politika"
-   ],
-   "image": "https://image.smedata.sk/image/w660-h440/1f0bf1a3-1ca3-6350-be47-23e809558118.jpg",
-   "summary": "Audit by sa mal konať budúci rok v januári.",
-   "via": "rss"
-  },
-  {
-   "id": "d8761abb558c4632",
-   "title": "Pospíšil vytiahol filigránske zakončenie. Čo priznal po svojom góle?",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPV3RiNHR3a0l6MXlhTjBITE4wM0FFM2VWSzdWTFZWcXZObk1IczlueW1NOW5yN3NkY0xsbFlDcTVwVVFCN2tSQnMtRXFqQ3l4eFREM1ZCeEd1ZE5YcEJadFFjY3N2M3A4Zjgyc1FjdWhzUWFHU3ROaFZSaHI5bjVKV2FTRS00ZVdoMVZRVVJmTEpLeVhQa2hfd19jVnV3MnBrLUtVNG1GRGpkZXp2QXVyWTZjbHlIdWhKUkFvMVFOTmpXdWpzbE9KbE5wRXB4WXF2cDhNcw?oc=5",
-   "isGoogleLink": true,
-   "source": {
-    "name": "Flashscore.sk",
-    "domain": "flashscore.sk",
-    "url": "https://www.flashscore.sk"
-   },
-   "publishedAt": "2026-12-11T15:55:35.000Z",
-   "firstSeenAt": "2026-12-12T08:35:11.191Z",
-   "categories": [
-    "sport"
-   ],
-   "image": "",
-   "summary": "",
-   "via": "googlenews"
-  },
-  {
-   "id": "0687d2a912ec1198",
-   "title": "Demokrati: Využívanie kariet na envirorezorte preverí vládny audit",
-   "url": "https://www.teraz.sk/slovensko/demokrati-vyuzivanie-kariet-na-enviro/1014826-clanok.html",
-   "isGoogleLink": false,
-   "source": {
-    "name": "TERAZ.sk",
-    "domain": "teraz.sk",
-    "url": "https://teraz.sk"
-   },
-   "publishedAt": "2026-12-11T15:55:00.000Z",
-   "firstSeenAt": "2026-12-11T16:52:55.628Z",
-   "categories": [
-    "politika"
-   ],
-   "image": "",
-   "summary": "Ministerstvo financií oznámilo, že vládny audit s predpokladaným začiatkom v januári 2027 preverí skutočnosti uvedené v podnete, ktorý podali Demokrati.",
-   "via": "rss"
-  },
-  {
-   "id": "4ceb39369fc2a33b",
-   "title": "Koliba v centre Košíc vyvolala kontroverziu a rozdelila úrady. Mesto sa obáva precedensu",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOcF85ZXViWlVOenByT09BYk01YXFzbElBVTY3SDliU29mbDR5cXZlNjJET0hKYmtNNzVEcVRZZFg4cmhma09xRUY0bUQ5QnF2RDFGakFIZWd5eVRwV0ZzME1SdE1XckcyVU5HX3hUTW9XcnM4Sm1xQ2xGdXdwdWxKeGZCbHBaUGV1NFM2bUJ5UVdCalQ3d05wMTZDU0pGdnlUeGlDVENuYW9QNHlkd3FPZzVMLVFZYXNlZ2c?oc=5",
-   "isGoogleLink": true,
-   "source": {
-    "name": "Korzár",
-    "domain": "korzar.sme.sk",
-    "url": "https://korzar.sme.sk"
-   },
-   "publishedAt": "2026-12-11T15:52:14.000Z",
-   "firstSeenAt": "2026-12-12T08:35:13.455Z",
-   "categories": [
-    "politika"
-   ],
-   "image": "",
-   "summary": "",
-   "via": "googlenews"
-  },
-  {
-   "id": "d1d1f698beaa2938",
-   "title": "Lekár z Dunajskej Stredy skončil vo väzbe. Od pacientov mal pýtať peniaze za recepty aj péenky",
-   "url": "https://www.pravda.sk/spravy/domace/clanok/2096415-lekar-z-dunajskej-stredy-skoncil-vo-vazbe-od-pacientov-mal-pytat-peniaze-za-recepty-aj-peenky",
-   "isGoogleLink": false,
-   "source": {
-    "name": "Pravda",
-    "domain": "pravda.sk",
-    "url": "https://pravda.sk"
-   },
-   "publishedAt": "2026-12-11T15:50:00.000Z",
-   "firstSeenAt": "2026-12-11T16:52:53.680Z",
-   "categories": [
-    "politika"
-   ],
-   "image": "https://prvd.sk/cdn/2015/02/10/4x3-medium/uplatok-korupcia-zdravotnictvo-lekar.jpg?v=T/w",
-   "summary": "Všeobecného lekára pre dospelých, ktorého polícia obvinila z pokračovacieho prečinu prijímania úplatku, vzali v piatok do väzby. Rozhodol o tom sudca, ktorý sa stotožnil s návrhom prokurátora. Informoval o tom hovorca…",
-   "via": "rss"
-  },
-  {
-   "id": "81ec657386cc6182",
-   "title": "Bývalý tréner Maroka je blízko k návratu do Francúzska. Zmluvu môže podpísať už čoskoro",
-   "url": "https://sportnet.sme.sk/spravy/futbal-byvaly-trener-maroko-regragui-zrejme-zmluva-stade-rennes-ligue-1-2026-2027/",
-   "isGoogleLink": false,
-   "source": {
-    "name": "SME Šport",
-    "domain": "sportnet.sme.sk",
-    "url": "https://sportnet.sme.sk"
-   },
-   "publishedAt": "2026-12-11T15:48:41.000Z",
-   "firstSeenAt": "2026-12-11T16:52:54.405Z",
-   "categories": [
-    "sport"
-   ],
-   "image": "https://mediamanager.ws/images/1000x0/pages/s/sportnet.sme.sk/2024/01/ivory-coast-afcon-soccer006595.jpg",
-   "summary": "Účastníka Ligue 1 aktuálne hľadá nástupcu za odvolaného Francka Haisea.",
-   "via": "rss"
-  },
-  {
-   "id": "31f63d69c6e6654e",
-   "title": "Diskusia: Nová vláda ešte ani nezačala a Netanjahu už mobilizuje odpor. Stúpencov volá do ulíc",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNN3c2MTROeUVQTHJZbEV2NVlzTkhZSUVocmd4eHdJQUI2SlUweUNfZU04Z1lhV01SLUNxcWpUSVR0TDlrYXB1RWo3NFV4STRBWHMtYjBaSV9jWkMxUXFMZF9Fck5teWZUcXZxSmtSSDFZMUtseHp3d1FHbGQwdmtzaE1lcjhUMlhfN3ROOEpwRTZnalM5bEc2ZEQzaHB5SDNDQ2lzMngxVS1OR2VTcnMwWkI4N3dnc09ZMmVBdWR1UXEzaTBL?oc=5",
-   "isGoogleLink": true,
-   "source": {
-    "name": "Aktuality",
-    "domain": "aktuality.sk",
-    "url": "https://www.aktuality.sk"
-   },
-   "publishedAt": "2026-12-11T15:47:26.000Z",
-   "firstSeenAt": "2026-12-11T16:53:01.725Z",
-   "categories": [
-    "politika"
-   ],
-   "image": "",
-   "summary": "",
-   "via": "googlenews"
-  },
-  {
-   "id": "4edaaa30a1ae1bec",
-   "title": "Tomáš ukázal tri spôsoby, ako otvoriť druhý pilier. Štátu by peniaze pomohli len nakrátko",
-   "url": "https://www.sme.sk/domov/c/tomas-ukazal-tri-sposoby-ako-otvorit-druhy-pilier-statu-by-peniaze-pomohli-len-nakratko",
-   "isGoogleLink": false,
-   "source": {
-    "name": "SME Domov",
-    "domain": "sme.sk",
-    "url": "https://sme.sk"
-   },
-   "publishedAt": "2026-12-11T15:46:47.000Z",
-   "firstSeenAt": "2026-12-11T16:52:57.509Z",
-   "categories": [
-    "politika"
-   ],
-   "image": "https://image.smedata.sk/image/w660-h440/1ef8a99b-dd4d-6ae6-936d-956c51b6d783.jpg",
-   "summary": "Návrat z druhého piliera by zvýšil dôchodky o desiatky eur. Neskôr by zaťažil rozpočet.",
-   "via": "rss"
-  },
-  {
-   "id": "e82dea01fbc123b7",
-   "title": "EU Enlargement: Lessons from Albania and Montenegro",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZWV4RlF6eEhnNnhGdlZFNFhuc29MclNudjByRWxJN3IwZTdwMHVPLWNzU3BjREJqT0RLWlQ2RWdLS2htemp1cTZZNmdBNjhNS2w3cXVOaFNHRWlINmY1YVhkMEhvTy1Zd0J1Mlgzenhra21aVUUyLXc2em1EdnpDckl2VmZZWV81dVBSb2JFS0k4SS1LUWgwWWlvc1RTOFRUWWdORm41dFpmYW9ERmJEUllXZHhwSGx4dFE?oc=5",
-   "isGoogleLink": true,
-   "source": {
-    "name": "European Parliament",
-    "domain": "europarl.europa.eu",
-    "url": "https://www.europarl.europa.eu"
-   },
-   "publishedAt": "2026-12-11T15:44:13.000Z",
-   "firstSeenAt": "2026-12-11T16:53:01.725Z",
-   "categories": [
-    "politika"
-   ],
-   "image": "",
-   "summary": "",
-   "via": "googlenews"
-  },
-  {
-   "id": "fc83bb7fbfd7eeca",
-   "title": "COP31 Climate Change Conference - Part I: Issues at Stake",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQcm56dkE2T0VsNDRQX1E2LWI1UmlZNDBlMVU1cUZzWHE4aG12MkZKdTRfRGJlV25HVHJ4b0VaQ3N4bGRCVHp0ZU1tbDJURmEzVjJSWURlV2FZX2FBSFdtWGhXMjA0b25sckhMX0NYRW15dFVjTHRPeWx2LWc1V0ZwTjJ5U2dzYVk0dGsxb0hQcUx6dXJWQTRnRVdWdHAzdWJpb0hFWVBaY1B4aHpybEJwcTkxdmgzYVJTUEE?oc=5",
-   "isGoogleLink": true,
-   "source": {
-    "name": "European Parliament",
-    "domain": "europarl.europa.eu",
-    "url": "https://www.europarl.europa.eu"
-   },
-   "publishedAt": "2026-12-11T15:44:13.000Z",
-   "firstSeenAt": "2026-12-12T08:35:14.809Z",
-   "categories": [
-    "politika"
-   ],
-   "image": "",
-   "summary": "",
-   "via": "googlenews"
-  },
-  {
-   "id": "d9350f7710846215",
-   "title": "Disability inclusion within EU social funding: implementation, monitoring and safeguards",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOYXFvbmRqQmZDdnJSblNJeTN5ckxXbWY2YnVCR0hWdmRCZkpKNHpneDJVSV9iM1FPS212VHJ2cVFWRnBRREdRYUlfSjN5eldPOU1BWl9zQVRtLTM1VWQ1ZS02bmppUU1GWDlsWG04Y0FuN1d1anIxZ2ItMlg1MTJWMzBEYWxTdUZPcVBwWUk0ZXN4UWZBOWZRUTZSbHlEaVkzY2hWZm9oTDlOcWdRcEJSMDYzQ3BZZ0JkZHc?oc=5",
-   "isGoogleLink": true,
-   "source": {
-    "name": "European Parliament",
-    "domain": "europarl.europa.eu",
-    "url": "https://www.europarl.europa.eu"
-   },
-   "publishedAt": "2026-12-11T15:44:12.000Z",
-   "firstSeenAt": "2026-12-12T08:35:14.809Z",
-   "categories": [
-    "politika"
-   ],
-   "image": "",
-   "summary": "",
-   "via": "googlenews"
-  },
-  {
-   "id": "1c658d2d3001c3bd",
-   "title": "Na diaľnici D1 v smere do Bratislavy havaroval opitý vodič",
-   "url": "https://www.sme.sk/domov/c/na-dialnici-d1-v-smere-do-bratislavy-havaroval-opity-vodic",
-   "isGoogleLink": false,
-   "source": {
-    "name": "SME Domov",
-    "domain": "sme.sk",
-    "url": "https://sme.sk"
-   },
-   "publishedAt": "2026-12-11T15:42:43.000Z",
-   "firstSeenAt": "2026-12-11T16:52:57.509Z",
-   "categories": [
-    "politika"
-   ],
-   "image": "https://image.smedata.sk/image/w660-h440/019b2779-a708-7282-b91e-d1304c371648.jpg",
-   "summary": "Nafúkal takmer 3,5 promile.",
-   "via": "rss"
-  },
-  {
-   "id": "fb3d71395706b19f",
-   "title": "Kritický nedostatok pitnej vody na Slovensku. Ďalšie obce vyhlásili mimoriadnu situáciu, zásoby sa míňajú",
-   "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSkhwdDB4YkdfdnZvekJqR091SkZUNVp6UTNqT3luajkzbi1wYzBxODNtZmlOcG1fcTF2T2o3SnNIM2RhMFVfeWdMZnB5a2kzQVN6bjZfWVF5bE9YbWU0TUZqU0I4aDlycTdEbVZuTXQ1cnVuWEctdjVrX0ppZDB3QjhxWGctUmQ4UDRfVjJZbVp0alY3azE3ejd1M19aTkJ6MnYzeEg2SE1mcGwwQ1NadEpZUmM1eDZjWjh5cDYteVdYTDFOck9pcFhYZDJMT2JzSWprWQ?oc=5",
-   "isGoogleLink": true,
-   "source": {
-    "name": "Pravda",
-    "domain": "pravda.sk",
-    "url": "https://www.pravda.sk"
-   },
-   "publishedAt": "2026-12-11T15:42:16.000Z",
-   "firstSeenAt": "2026-12-12T08:35:13.454Z",
-   "categories": [
-    "politika"
-   ],
-   "image": "",
-   "summary": "",
-   "via": "googlenews"
-  },
-  {
-   "id": "3993c0769118785c",
-   "title": "Živnostníkov čaká od januára ďalší zásah do peňaženiek. Na jednu dôležitú zmenu si musia dať pozor sami",
-   "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxONWxmbmUyZ3h4bW1Nb1d4SUZkWldtdkVfRS1ycXpzMl9nVXVfUjBnWHJ1ZjluWWVWT3RnQ0MzMmptenFRamFFNjFxMzlPcTdnWUdtSW82QU0zOU5lRVpEd3VWdGZweVRBSDZLYzFKb0xZdVZTNW82X2FEMXZvck4xZjdIT0FBUVQ5SXRQbGFIMzVJVlkyZ1NWQzZQWExoM3ZQQktObzBCQlBIQWdkbzdtNW41dHRJaFdEZHU1cHlPaktnTDF4QTAzSHdScGFXVFBWU0RwQ0VFeWx0MkV3WU1rYg?oc=5",
-   "isGoogleLink": true,
-   "source": {
-    "name": "TA3",
-    "domain": "ta3.com",
-    "url": "https://www.ta3.com"
-   },
-   "publishedAt": "2026-12-11T15:41:51.000Z",
-   "firstSeenAt": "2026-12-12T08:35:09.243Z",
-   "categories": [
-    "ekonomika"
-   ],
-   "image": "",
-   "summary": "",
-   "via": "googlenews"
-  },
-  {
-   "id": "acb7ae0abb1cd184",
-   "title": "Anglické tímy po viac ako desaťročí bez víťazstva v LM",
-   "url": "https://www.teraz.sk/sport/anglicke-timy-po-viac-ako-desatroci/1014820-clanok.html",
-   "isGoogleLink": false,
-   "source": {
-    "name": "TERAZ.sk",
-    "domain": "teraz.sk",
-    "url": "https://teraz.sk"
-   },
-   "publishedAt": "2026-12-11T15:41:00.000Z",
-   "firstSeenAt": "2026-12-11T16:52:53.011Z",
-   "categories": [
-    "sport"
-   ],
-   "image": "",
-   "summary": "Tímy anglickej futbalovej Premier League po viac ako desaťročí nedosiahli v Lige majstrov ani jediné víťazstvo.",
-   "via": "rss"
-  },
-  {
-   "id": "8beb85b7a61fc66a",
-   "title": "Pitná voda sa nebezpečne míňa. V troch slovenských obciach vyhlásili mimoriadnu situáciu",
-   "url": "https://www.pravda.sk/spravy/domace/clanok/2096407-pitna-voda-sa-nebezpecne-mina-v-troch-slovenskych-obciach-vyhlasili-mimoriadnu-situaciu",
-   "isGoogleLink": false,
-   "source": {
-    "name": "Pravda",
-    "domain": "pravda.sk",
-    "url": "https://pravda.sk"
-   },
-   "publishedAt": "2026-12-11T15:40:00.000Z",
-   "firstSeenAt": "2026-12-11T16:52:53.680Z",
-   "categories": [
-    "politika"
-   ],
-   "image": "https://prvd.sk/cdn/2026/11/17/2563461/4x3-medium/pitna-voda-armada-dediny-rimavska-sobota.jpg?v=T/w",
-   "summary": "Mimoriadnu situáciu vyhlásili v piatok v obciach Kalša v okrese Košice-okolie a Slivník i Kuzmice v okrese Trebišov. Dôvodom je kritický nedostatok pitnej vody a ohrozenie zásobovania obyvateľstva pitnou vodou z…",
-   "via": "rss"
-  },
-  {
-   "id": "7c62c683bad497c9",
-   "title": "86-ročný miliardár vyrába obľúbený nápoj Slovákov. Teraz oznámil koniec výroby známych syrov",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPblZQVm1QbWZrc3FZYkU1T0hxeWY4X1h4aTVwc2Jta3Jka0tDZTVGZG9QaElLSV9Gd0NlblViNUUzRmdmY3FYeHhOdTlmeXZmQ19rM05BT1MyRTFrTDd0ZXoweFltWFRLZDMxR3UycXFLYXlyVkpoOWVKekowOGJkaXc3Z1pQMEJ6TjJCZUtyTktOQUpIUUdTT1F1UzNpakp5YTlOdG5nNVJRRHNHeWNYaE5DSmZUbUgy?oc=5",
-   "isGoogleLink": true,
-   "source": {
-    "name": "Startitup.sk",
-    "domain": "startitup.sk",
-    "url": "https://www.startitup.sk"
-   },
-   "publishedAt": "2026-12-11T15:39:44.000Z",
-   "firstSeenAt": "2026-12-12T08:35:08.670Z",
-   "categories": [
-    "ekonomika"
-   ],
-   "image": "",
-   "summary": "",
-   "via": "googlenews"
-  },
-  {
-   "id": "f13c0f04bdb10381",
-   "title": "Slovensko je na chvoste. Horšie plány na trhu práce má už len Rumunsko",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5vb01wQXRpdlE5YmtKRmxsVFRQNGJiMmJtdXptNzMzR3NPUmM1SFRaN20zVEw0OEM3WVNpU3g2TGFYcTc1cUkwZTlVOEc2dldndlljZHlabVZ6d1luQ2s3cWliNDNBUTBZU1Bpc3R3?oc=5",
-   "isGoogleLink": true,
-   "source": {
-    "name": "SME.sk",
-    "domain": "sme.sk",
-    "url": "https://www.sme.sk"
-   },
-   "publishedAt": "2026-12-11T15:39:33.000Z",
-   "firstSeenAt": "2026-12-11T16:52:55.491Z",
-   "categories": [
-    "ekonomika"
-   ],
-   "image": "",
-   "summary": "",
-   "via": "googlenews"
-  },
-  {
-   "id": "3e732e1e08fa4542",
-   "title": "Nezamestnanosť na Slovensku: najvyššia vo V4, nábor stagnuje - Diskusia",
-   "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9tbmo4ZHVDM1JfbTg3d3BMX083TElsazl6ODdPYzlfQkxWclVVcXh5U2ZZOUd6WmJhZWVpNDhWNXhscnB0X1JhRkItbjg0Ul9XWFhnVEhRaG9TSFB3RDhZb0hsMVVpNUhvcno4d0ln?oc=5",
-   "isGoogleLink": true,
-   "source": {
-    "name": "SME.sk",
-    "domain": "sme.sk",
-    "url": "https://www.sme.sk"
-   },
-   "publishedAt": "2026-12-11T15:39:33.000Z",
-   "firstSeenAt": "2026-12-12T08:35:13.455Z",
-   "categories": [
-    "politika"
-   ],
-   "image": "",
-   "summary": "",
-   "via": "googlenews"
-  },
-  {
-   "id": "cb87fe7b07b8948f",
-   "title": "Uchádzači hľadajú prácu mesiace, firmy sa sťažujú na nedostatok ľudí. Ako je to možné?",
-   "url": "https://www.sme.sk/index/c/nezamestnanost-slovensko-trh-prace",
-   "isGoogleLink": false,
-   "source": {
-    "name": "SME Ekonomika",
-    "domain": "sme.sk",
-    "url": "https://sme.sk"
-   },
-   "publishedAt": "2026-12-11T15:39:06.000Z",
-   "firstSeenAt": "2026-12-11T16:52:51.113Z",
-   "categories": [
-    "ekonomika"
-   ],
-   "image": "https://image.smedata.sk/image/w660-h440/1ef88b0a-078f-6d1e-9bde-7b51221e482c.jpg",
-   "summary": "Firmy hľadajú technikov a ľudí s digitálnymi zručnosťami.",
-   "via": "rss"
-  },
-  {
-   "id": "dd005d51984eaee2",
-   "title": "Nové obchody môžu posilniť slovenskú pokladnicu: Kaliňák otvoril dvere miliónovým zákazkám",
-   "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE82NlFDaUVuR1J3ZjZqSDBIdlJFT0I3QXQ1LXdMV0E4cmk1X3A0bmxwdVFGTmQzS29FQ0xsLW10b2tPem95T1ZLQzBuQlUyZE1pMmNDVlA4QWN5dVVKUS1hN1hkVE0tQVRXTlZVeA?oc=5",
-   "isGoogleLink": true,
-   "source": {
-    "name": "eReport.sk",
-    "domain": "ereport.sk",
-    "url": "https://ereport.sk"
-   },
-   "publishedAt": "2026-12-11T15:37:44.000Z",
-   "firstSeenAt": "2026-12-11T16:52:52.854Z",
-   "categories": [
-    "marketing"
-   ],
-   "image": "",
-   "summary": "",
-   "via": "googlenews"
-  },
-  {
-   "id": "b90654d035507c83",
-   "title": "Americká vláda nalieha na predstaviteľov kubánskeho režimu, aby odišli do tureckého exilu",
-   "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9kbmRBWEU2bnBYdXlrdThSbEFVM2gycE9FMTBMVy12X0V1NFBsZFdLdUdfTF9FNDV1SG9va2tHcVF5bU1JMC1WSmsyMnRoYWlSSXZiM3ZTenBIWDdha3c?oc=5",
-   "isGoogleLink": true,
-   "source": {
-    "name": "Denník N",
-    "domain": "dennikn.sk",
-    "url": "https://dennikn.sk"
-   },
-   "publishedAt": "2026-12-11T15:37:28.000Z",
-   "firstSeenAt": "2026-12-11T16:53:01.725Z",
-   "categories": [
-    "politika"
-   ],
-   "image": "",
-   "summary": "",
-   "via": "googlenews"
-  },
-  {
-   "id": "1e98d862a3df346f",
-   "title": "Firmy si cez Hercules programujú vlastný softvér namiesto Salesforce",
-   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPNlI3Sk40ejE5bjk2WVhjd2ZKT0YzakxjSmhGT1MzUy1QbS12SnpmY3pZTGFyb1BBdnhDUXVMcDNTZzZkMGtwREMwTVhkcWZRSFJfbmZfRjBkZ1R5dXR6MzlVaWxFenQ2TnFqQzFDeWpVMzZKaWhheHN0UEU3b2VEZ2RHcm13Q0xCSk9iTWd1LUNianpBckVKNXBZdDc?oc=5",
-   "isGoogleLink": true,
-   "source": {
-    "name": "Štandard",
-    "domain": "standard.sk",
-    "url": "https://standard.sk"
-   },
-   "publishedAt": "2026-12-11T15:37:26.000Z",
-   "firstSeenAt": "2026-12-12T08:35:10.376Z",
-   "categories": [
-    "ekonomika"
-   ],
-   "image": "",
-   "summary": "",
-   "via": "googlenews"
-  },
-  {
-   "id": "209c91db88815711",
-   "title": "Spor o trasu obchvatu Zvolena pokračuje, tentokrát na súde",
-   "url": "https://dennikn.sk/5901102/spor-o-trasu-obchvatu-zvolena-pokracuje-tentokrat-na-sude/",
-   "isGoogleLink": false,
-   "source": {
-    "name": "Denník N",
-    "domain": "dennikn.sk",
-    "url": "https://dennikn.sk"
-   },
-   "publishedAt": "2026-12-11T15:36:02.000Z",
-   "firstSeenAt": "2026-12-11T16:52:54.243Z",
-   "categories": [
-    "ekonomika"
-   ],
-   "image": "https://img.dennikn.sk/wp-static/2025/08/TBEN8848-copy.jpg?w=450&h=300&fit=crop&fm=jpg&q=85&s=309547dfc0197673938c9986a6f7d3ed",
-   "summary": "Kadiaľ by mal viesť obchvat Zvolena? Ešte začiatkom tohto roka to vyzeralo, že odpoveď na túto otázku je jasná. Ministerstvo životného prostredia vtedy rozhodlo, že najlepší bude takzvaný „sliačsky“ variant. Ten celé…",
-   "via": "rss"
-  },
-  {
-   "id": "396a045f124548f5",
-   "title": "Nikto neprotestuje. Tak prečo by sa báli?",
-   "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPcm1rRm0zUm1xQ2JPTWJxUzgxVmMyV0FrQm02LXp1V09lY3NLU2ZyZmRGUFRWT3lUVlBXZ2k5aVR3WEpyT0c0czlRS1hPOHlTblFYTUtqLUxvZndZRUxIUzVWTk9rUDU1V3Q3bEtDcDhaSWRVdDQxVEowem9Na2ZNYnA1cGhaeDJU?oc=5",
-   "isGoogleLink": true,
-   "source": {
-    "name": "blog.sme.sk",
-    "domain": "blog.sme.sk",
-    "url": "https://blog.sme.sk"
-   },
-   "publishedAt": "2026-12-11T15:35:23.000Z",
-   "firstSeenAt": "2026-12-11T16:53:00.991Z",
-   "categories": [
-    "politika"
-   ],
-   "image": "",
-   "summary": "",
-   "via": "googlenews"
-  },
-  {
-   "id": "b34414dd3ede8fea",
-   "title": "Slováci do stíhačky nepostúpili: Borguľa nemal na trati sily, Maťko nezvládol stojku po psychickej stránke",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNM1dzZUZTZzctTDdwV3RZQ2lKTWx5U28yNnMzWjJBcHRKZ1BXVEl6YWU5bnF3MWM4b3pmSkhBZWVxd1d1bUMxNmhzUjlVbjRJSVRhbDdrbFUwZGdudUNCVHNaaGU1RDVsRURSOEp1Vy1ybzFuSmROeUp3dDNsVXdQZ0tTcFMtUVVnQnFmQmgyTjFpTU1QdlhOMzVWZE9GRXVpZVJMbE9HdkdrVVB2cUVMQzRER1o1cVhHMHZ5MTFKUzdwaldIaTl1X1RlZFhrTjJseGc?oc=5",
-   "isGoogleLink": true,
-   "source": {
-    "name": "Spravodajský portál RTVS",
-    "domain": "spravy.stvr.sk",
-    "url": "https://spravy.stvr.sk"
-   },
-   "publishedAt": "2026-12-11T15:35:07.000Z",
-   "firstSeenAt": "2026-12-11T16:52:58.297Z",
-   "categories": [
-    "sport"
    ],
    "image": "",
    "summary": "",
